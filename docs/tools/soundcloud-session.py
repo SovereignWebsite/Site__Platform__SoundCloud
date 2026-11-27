@@ -8,7 +8,7 @@
   sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
 The app's client ID and secret come from environment variables (names in SC_ID_VAR and SC_SECRET_VAR, default
-SC_CLIENT_ID and SC_CLIENT_SECRET), set by the account holder on the session's environment. They are sent only to
+SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET), set by the account holder on the session's environment. They are sent only to
 secure.soundcloud.com in the token request body (SoundCloud refuses HTTP Basic for the user grants, tested 27 Nov
 2026) and never printed. "sc.py probe" checks the client credentials with a dummy code: invalid_grant means they work. Tokens live only in ~/.sw-secret/sc/state.json.enc, encrypted with sgit to this
 session's own key; plaintext exists only in memory. Nothing secret is printed.
@@ -42,7 +42,7 @@ def save(st):
 def b64(b): return base64.urlsafe_b64encode(b).rstrip(b'=').decode()
 
 def creds():
-    i, k = os.environ.get(os.environ.get('SC_ID_VAR', 'SC_CLIENT_ID'), ''), os.environ.get(os.environ.get('SC_SECRET_VAR', 'SC_CLIENT_SECRET'), '')
+    i, k = os.environ.get(os.environ.get('SC_ID_VAR', 'SOUND_CLOUD_CLIENT_ID'), ''), os.environ.get(os.environ.get('SC_SECRET_VAR', 'SOUND_CLOUD_CLIENT_SECRET'), '')
     if not i or not k: sys.exit('client ID or secret variable not set (see SC_ID_VAR / SC_SECRET_VAR)')
     return i, k
 
