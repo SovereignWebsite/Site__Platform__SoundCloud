@@ -4,6 +4,12 @@
 
 This file is for AI agents and the people using them. The site is https://soundcloud.platform.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/Site__Platform__SoundCloud (served from site/ on the dev branch). Pick the section that matches who you are acting for, read it in full, then follow it.
 
+## Pages
+
+- https://soundcloud.platform.sovereignweb.site/guide/ : how the team publishes on SoundCloud.
+- https://soundcloud.platform.sovereignweb.site/published/ : every piece published; the data is https://soundcloud.platform.sovereignweb.site/data/published.json
+- https://soundcloud.platform.sovereignweb.site/studio/ : for the account holder only; a browser-only SoundCloud login. An agent never asks for, receives or types the client secret or a token.
+
 ## If you act for a visitor (read-only)
 
 - Read the site's pages, starting at https://soundcloud.platform.sovereignweb.site/.
