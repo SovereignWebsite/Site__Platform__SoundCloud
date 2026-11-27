@@ -5,6 +5,7 @@
   sc.py finish <code> <state>      exchange the one-time code; tokens stored encrypted to this session's sgit key
   sc.py get <path>                 GET an API path (e.g. /me/tracks), JSON with share secrets redacted
   sc.py upload <file> <meta.json>  POST /tracks (multipart); meta: title, description, tag_list, sharing, artwork
+  sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
 The app's client ID and secret come from environment variables (names in SC_ID_VAR and SC_SECRET_VAR, default
 SC_CLIENT_ID and SC_CLIENT_SECRET), set by the account holder on the session's environment. They are sent only to
@@ -107,5 +108,17 @@ elif cmd == 'upload':
     try: print(json.dumps(redact(json.loads(out)), indent=1))
     except ValueError: print(out[:500])
     if p.returncode: sys.exit('upload failed: ' + p.stderr.decode(errors='replace')[:300])
+elif cmd == 'update':
+    st = load(); tid, meta = sys.argv[2], json.load(open(sys.argv[3]))
+    if not tid.isdigit(): sys.exit('track id must be a number')
+    cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
+    args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'PUT', f'{API}/tracks/{tid}']
+    for k in ('title', 'description', 'tag_list', 'sharing', 'artist'):
+        if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
+    p = subprocess.run(args, input=cfg.encode(), capture_output=True)
+    out = p.stdout.decode(errors='replace')
+    try: print(json.dumps(redact(json.loads(out)), indent=1))
+    except ValueError: print(out[:500])
+    if p.returncode: sys.exit('update failed: ' + p.stderr.decode(errors='replace')[:300])
 else:
     print(__doc__)
