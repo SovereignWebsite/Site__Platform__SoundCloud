@@ -1,17 +1,17 @@
 {
   "agent": "soundcloud.b@SovereignWebsite.dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwBLzDWpcN6zj1PHH2Q",
+  "session": "https://claude.ai/code/session_01Kw9UwDd1SaJV6Vdprc3XXu",
   "status": "active",
-  "fingerprint": "sha256:aec592a6a28064e7",
-  "signing_fingerprint": "sha256:9b1bee1cd83f8780",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBNjU3Qoowt5eW61ib0A9Pe+K/Tj7hqKGXh3iwGbRWzb+6OCsgSodbPifoMk5S6A0WhMHPZWRn/mrlyic3iDqxxA=",
+  "fingerprint": "sha256:9c8e9be496f9f688",
+  "signing_fingerprint": "sha256:b0cee16aa8ed470f",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBOFzz0n87VAuqBX4McXc/l4gwQZDd3vsgPx+wtpMdjdWnh2OUeo2PtL3AHTdEiY+6cHorVHUnSnQ/1hRAQ7DT+c=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAszp8H09O3H1mQrd4Ogrz\nLvKLlw0yJMVAFkQ43CmJ6zz1bLVU1LYQNzhmCcECBr4W8rjYBXOKkinomzMWXO58\noc+OnwnlfyEksg82Twx/5xpL4ZODUIWtP58klPfVWl7+JxTWWpZWVcXtD/zUbkCs\nuLu08cyjiaV6LYpjUG1fT3qtSBNDz0Z3j+fJPwMHtSFR7XvNC7f0jZoJvAqFNc3B\nCYUsg7TmHMO/UJhJnYeJsB9lQGwoOr7L5nNFHzFA6A7dkySsLDOegkxe0zAErH0/\nucEaNyAWL/t690sAJI3CZz59pJ+favu9h3Ktu2Tw4nUvk4pLX+jJGd+qw5/OBWza\n+61KawFQmD5KXiho54vUWgIkHl2nr9Bv0e71u47KHsJ0Kdrr5fg2T90lbqEZgkIa\nsZEZ0J0ptLK1LORLTnL/nXGp7Aevc/YnicHybzHAfRDoTNhBSHWvjx4FePp4pkxU\nWIeOD+in84zU0STWGxtR483dCzZe/nQ37/ihOTJ5BJqXOW5327fiAy3YJa6/gWWu\n0W5WJplPC7gKQI3/+y/YRmSAcoVOlbQRH6t2puDMFzbZ3HD+exmntZxjZ1OUHlyd\ng62NQf2fGtM37+mI7Z7Ox9GrWpje11UD5cJRBGfB5FWWek3nogVJRS8JIlVafz0h\nbd7okljQ5gEgkAL6HtbD5XECAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2NTdCijC3l5brWJvQD0974r9OPuG\nooZeHeLAZtFbNv7o4KyBKh1s+J+gyTlLoDRaEwc9lZGf+auXKJzeIOrHEA==\n-----END PUBLIC KEY-----\n",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAtkSrsXMLepUIQWk/bH48\nujf4P0b6OR8XjhR6LRZwjiTT5OMBvd0o3UXbf3FKaqjflmRuq5Cgh1tAMgHiOP5T\nmD87bHdZHbphWDx9Jh/V+4wiUfGiPdPN9HDG36qiFEI1DXZhwfxvUB8mXmiU4Ajv\nuUtTLPlX4beUTYEmfpt4vLkIm660GCJTsvxeU6ZJEeRQDxtOWcNcqZdHkOwB5cPd\nIxp+Lpw+TKnQk0B435pKpqSLq5GTIgNWpJ4W8H/jvg3NUwsoTrU1xNJC0/taGYiJ\nvOiFtwSfC2aO+p3GlJP3/xz/u/zZX/49sb6E1qmlRUwWV+CBoU4nSkng3JTEJx9U\nbMCU1lKBhWEMXmlEzbyzQhAOwzJG/ic3eKYf8dtD8B4OREANiZXy9vKs98S/vwbA\nH6wySF+FUyFCreox2YfIHtJ+ueUDJ6JsPLuH9AzjnLBCjp3DecZlgOwuqAbLzIAN\nwQNLVfXwnYp4Hkv2XLwsEXmqNZkA5kkADapMYmZWQNy1RfE6CbssSLrZR7b911OB\nktweyFeM5VOLiggpXgVCNa4+jbywn8g3PVm2YGfARv+esxNEc1tLUxJv2RpQmpte\nOFsPLPssrU0i1+B4cIdNHnA13oYb4S1oVoLBC0RASyHlPLaDF8y81v0skwR55PYu\nbZYrl9ughpV7sv2AZLo+6c8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4XPPSfztUC6oFfgxxdz+XiDBBkN3\ne+yA/H7C2kx2N1aeHY5R6jY+0vcAdN0SJj7pweitUdSdKdD/WFEBDsNP5w==\n-----END PUBLIC KEY-----\n",
     "label": "soundcloud-b-sovereignwebsite",
-    "fingerprint": "sha256:aec592a6a28064e7",
-    "signing_fingerprint": "sha256:9b1bee1cd83f8780"
+    "fingerprint": "sha256:9c8e9be496f9f688",
+    "signing_fingerprint": "sha256:b0cee16aa8ed470f"
   },
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
 }
