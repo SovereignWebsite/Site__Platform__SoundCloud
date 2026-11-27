@@ -4,7 +4,7 @@
   sc.py start                      make PKCE verifier + state, print the login link for the account holder
   sc.py finish <code> <state>      exchange the one-time code; tokens stored encrypted to this session's sgit key
   sc.py get <path>                 GET an API path (e.g. /me/tracks), JSON with share secrets redacted
-  sc.py upload <file> <meta.json>  POST /tracks (multipart); meta: title, description, tag_list, sharing, artwork
+  sc.py upload <file> <meta.json>  POST /tracks (multipart); meta: title, description, tag_list, sharing, artist, license (e.g. cc-by), artwork
   sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
 The app's client ID and secret come from environment variables (names in SC_ID_VAR and SC_SECRET_VAR, default
@@ -100,7 +100,7 @@ elif cmd == 'upload':
     if not meta.get('title'): sys.exit('meta needs a title')
     cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
     args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'POST', API + '/tracks', '-F', 'track[asset_data]=@' + f]
-    for k in ('title', 'description', 'tag_list', 'sharing', 'artist'):
+    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license'):
         if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
     if meta.get('artwork'): args += ['-F', 'track[artwork_data]=@' + meta['artwork']]
     p = subprocess.run(args, input=cfg.encode(), capture_output=True)
@@ -113,7 +113,7 @@ elif cmd == 'update':
     if not tid.isdigit(): sys.exit('track id must be a number')
     cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
     args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'PUT', f'{API}/tracks/{tid}']
-    for k in ('title', 'description', 'tag_list', 'sharing', 'artist'):
+    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license'):
         if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
     p = subprocess.run(args, input=cfg.encode(), capture_output=True)
     out = p.stdout.decode(errors='replace')
