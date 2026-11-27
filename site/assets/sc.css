@@ -13,7 +13,7 @@ button.small{margin:.35rem .4rem 0 0;padding:.25rem .7rem;min-height:36px;font-s
 button:disabled{opacity:.55;cursor:wait}
 progress{width:100%;margin-top:1rem}
 .item{border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin:.6rem 0}
-.item h4{margin:0;font-size:1rem}.item .meta{color:var(--muted);font-size:.85rem;margin:.15rem 0 .3rem}
+.item h2,.item h4{margin:0;font-size:1rem}.item .meta{color:var(--muted);font-size:.85rem;margin:.15rem 0 .3rem}
 .item iframe{width:100%;height:166px;border:0;margin-top:.5rem}
 .error{color:#b3261e}@media (prefers-color-scheme:dark){.error{color:#f2b8b5}}
 pre{overflow-wrap:anywhere;word-break:break-all}

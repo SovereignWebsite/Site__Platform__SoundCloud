@@ -8,7 +8,7 @@
     if (!list.length) { box.appendChild(el('p', {}, 'Nothing published yet. The first pieces are waiting for the account holder to approve them.')); return; }
     list.forEach(function (p) {
       var it = el('article', { class: 'item' });
-      it.appendChild(el('h4', {}, p.title));
+      it.appendChild(el('h2', {}, p.title));
       it.appendChild(el('p', { class: 'meta' }, [p.date, p.kind, p.made_with].filter(Boolean).join(' · ')));
       if (p.description) it.appendChild(el('p', {}, p.description));
       if (p.credit) it.appendChild(el('p', { class: 'meta' }, 'Credit: ' + p.credit));

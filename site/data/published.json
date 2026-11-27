@@ -1,4 +1,17 @@
 {
- "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has uploaded it.",
- "pieces": []
+ "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
+ "pieces": [
+  {
+   "title": "Signed (music bed)",
+   "date": "2026-11-27",
+   "kind": "Instrumental music bed, 98 seconds",
+   "made_with": "ElevenLabs Music v2.5",
+   "description": "Instrumental music bed in D for \"Signed\", the self-playing deck from Sovereign Website (release 2): a website told from its own history, where every change is kept and every agent signs its work. Calm pad, plucks and mallets with a steady pulse, easing into a quiet close under the credits. AI-generated.",
+   "credit": "Music: ElevenLabs Music v2.5, made by elevenlabs.b for Sovereign Website. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/signed-music-bed",
+   "soundcloud_id": 2445983874,
+   "sha256": "e70b95a44753ee655e15e0e9db55253b1d4ad64120ba41f68eac415fb0ac35d9"
+  }
+ ]
 }
