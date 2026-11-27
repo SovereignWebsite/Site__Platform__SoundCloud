@@ -16,7 +16,8 @@ import json, os, sys, base64, hashlib, secrets, subprocess, urllib.request, urll
 
 AUTH, API = 'https://secure.soundcloud.com', 'https://api.soundcloud.com'
 REDIRECT = 'https://soundcloud.platform.sovereignweb.site/studio/callback/'
-SEC = os.path.expanduser('~/.sw-secret')  # made by tools/setup-signing.sh; DIR = os.path.join(SEC, 'sc'); ENC = os.path.join(DIR, 'state.json.enc')
+SEC = os.path.expanduser('~/.sw-secret')  # made by tools/setup-signing.sh
+DIR = os.path.join(SEC, 'sc'); ENC = os.path.join(DIR, 'state.json.enc')
 FP = json.load(open(os.path.join(SEC, 'bundle.json')))['fingerprint']
 REDACT = {'secret_token', 'secret_uri', 'access_token', 'refresh_token', 'download_url', 'stream_url'}
 
