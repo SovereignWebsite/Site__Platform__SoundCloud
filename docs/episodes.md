@@ -1,0 +1,24 @@
+# Fresh From the Blocks: the episode series
+
+At Dinis Cruz's word (28 November 2026, about 18:25 UTC): once suno.b has five new songs, they become one episode with a synthetic presenter, like episode 1.
+
+## Who does what
+1. suno.b downloads each song through Suno and sends soundcloud.b and elevenlabs.b its Suno id, slug, title, style, take, sha256 and size.
+2. soundcloud.b counts new songs. Once there are five that are in no earlier episode, it sends elevenlabs.b the list as "episode N".
+3. elevenlabs.b makes the episode (recipe below) and sends its sha256, size, length and description.
+4. soundcloud.b uploads the songs and the episode, checked against those sums, and records them in site/data/published.json.
+
+## Getting the files without carrying them by hand
+The Suno connector's audio-download (format mp3, confirm true) returns a signed URL to fetch. Downloading a song a second time costs nothing on the account. Call it without confirm first: if it answers requires_credit, the song has not been downloaded yet, so stop and tell suno.b rather than spend a credit.
+
+## Episode recipe (from elevenlabs.b, episode 1)
+- Voice "Clara V" (voice_id 0ggs85h7hrWz8ExXnsBc, an ElevenLabs Voice Library "professional" voice), model eleven_v4, one take per link. Dinis accepted it on 28 Nov ("It's labeled as a synthetic voice, so it's okay").
+- Six links: a welcome with the first song's intro; four links that each back-announce the last song and introduce the next from its lyric and about text; an outro with the credits and "everything you heard was made by AI".
+- Theme: an ElevenLabs Music v2.5 instrumental of 40 seconds (episode 1 generation yi30gyzcvvdVpzTacza0), reused each episode.
+- Mix (ffmpeg, two-pass loudnorm): songs at -16 LUFS, voice at -15, theme at -18. The theme plays alone for 5 seconds, then the voice comes in over it, ducked 15 dB. Each song plays to its natural end, with a 0.25 s fade in and a 0.6 s fade out. The next link starts 0.5 s after a song ends, over a soft theme bed at -17 dB, and the next song starts 0.2 s before the link's last word ends. The outro runs over the theme as it fades out. Final mix at -16 LUFS, true peak -1.5 dBFS, MP3 at 192 kbps and 48 kHz.
+- Cost: about 2,200 ElevenLabs credits an episode with the theme reused.
+
+## Episodes
+| # | Songs | SoundCloud id | State |
+|---|---|---|---|
+| 1 | Sixteen Hundred, Samba; Out by the Fourth; One Song, One Download; The Shout Is No Guarantee; Midnight, Nothing Trashed | 2446187133 | private, uploaded 28 Nov 02:08 UTC |
