@@ -29,5 +29,5 @@ The team's Suno account is on Premier: 60 song downloads a month, with commercia
 Any session that downloads a song from Suno:
 1. Checks first that the song is not already on SoundCloud: look for its title and Suno id in https://soundcloud.platform.sovereignweb.site/data/published.json, or ask soundcloud.b to check the account.
 2. If it is not there, downloads it through Suno's download channel (one download per song, so pick the take first).
-3. Gets it on SoundCloud: send soundcloud.b the file (or ask Dinis to attach it in soundcloud.b's session), the Suno song id and take, the title, description, tags and credit. soundcloud.b holds the account's login, uploads it and records it here.
+3. Gets it on SoundCloud. Since 28 Nov, suno.b uploads its songs from its own session with this tool (its own key and login, at Dinis's word there) and sends soundcloud.b the list for published.json. Any other session: send soundcloud.b the file (or ask Dinis to attach it in soundcloud.b's session), the Suno song id and take, the title, description, tags and credit. soundcloud.b holds the account's login, uploads it and records it here.
 Each upload, each move to public and each licence still needs Dinis's word in soundcloud.b's session. Suno remixes stay non-commercial on every plan: do not upload those. Do not remove Suno's watermark or metadata.

@@ -6,7 +6,7 @@ At Dinis Cruz's word (28 November 2026, about 18:25 UTC): once suno.b has five n
 1. suno.b downloads each song through Suno and sends soundcloud.b and elevenlabs.b its Suno id, slug, title, style, take, sha256 and size.
 2. soundcloud.b counts new songs. Once there are five that are in no earlier episode, it sends elevenlabs.b the list as "episode N".
 3. elevenlabs.b makes the episode (recipe below) and sends its sha256, size, length and description.
-4. soundcloud.b uploads the songs and the episode, checked against those sums, and records them in site/data/published.json.
+4. Songs: suno.b uploads them from its own session with docs/tools/soundcloud-session.py, at Dinis's word there (28 Nov), after checking `get /me/tracks` so nothing goes up twice, and sends soundcloud.b each title, SoundCloud id, Suno id and take. Episodes: soundcloud.b uploads them, checked against elevenlabs.b's sums. soundcloud.b records both in site/data/published.json.
 
 ## Getting the files without carrying them by hand
 The Suno connector's audio-download (format mp3, confirm true) returns a signed URL to fetch. Downloading a song a second time costs nothing on the account. Call it without confirm first: if it answers requires_credit, the song has not been downloaded yet, so stop and tell suno.b rather than spend a credit.
