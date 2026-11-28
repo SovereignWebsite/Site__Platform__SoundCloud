@@ -22,3 +22,12 @@ Tool: `docs/tools/soundcloud-session.py`, run with `python3 -I` from the reposit
 - The login lives with the session's container. A new session, or a container that is rebuilt, needs its own key and a new login.
 - Each upload, each change to public and each licence needs the account holder's word in the session.
 - Record every published piece in `site/data/published.json`; it shows on /published/.
+
+## Songs from Suno (Dinis Cruz's word, 28 November 2026)
+The team's Suno account is on Premier: 60 song downloads a month, with commercial use rights. Under Suno's Terms of Service (revised 10 August 2026, "Permitted Commercial Use"), a song may be used commercially, SoundCloud included, only once it has been downloaded through Suno's own download channel. Stream ripping (taking the player's audio file) is prohibited and carries no rights. One song is one download, whatever the formats or stems.
+
+Any session that downloads a song from Suno:
+1. Checks first that the song is not already on SoundCloud: look for its title and Suno id in https://soundcloud.platform.sovereignweb.site/data/published.json, or ask soundcloud.b to check the account.
+2. If it is not there, downloads it through Suno's download channel (one download per song, so pick the take first).
+3. Gets it on SoundCloud: send soundcloud.b the file (or ask Dinis to attach it in soundcloud.b's session), the Suno song id and take, the title, description, tags and credit. soundcloud.b holds the account's login, uploads it and records it here.
+Each upload, each move to public and each licence still needs Dinis's word in soundcloud.b's session. Suno remixes stay non-commercial on every plan: do not upload those. Do not remove Suno's watermark or metadata.
