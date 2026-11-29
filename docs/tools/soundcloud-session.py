@@ -100,7 +100,7 @@ elif cmd == 'upload':
     if not meta.get('title'): sys.exit('meta needs a title')
     cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
     args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'POST', API + '/tracks', '-F', 'track[asset_data]=@' + f]
-    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license'):
+    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license', 'permalink'):
         if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
     if meta.get('artwork'): args += ['-F', 'track[artwork_data]=@' + meta['artwork']]
     p = subprocess.run(args, input=cfg.encode(), capture_output=True)
@@ -113,7 +113,7 @@ elif cmd == 'update':
     if not tid.isdigit(): sys.exit('track id must be a number')
     cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
     args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'PUT', f'{API}/tracks/{tid}']
-    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license'):
+    for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license', 'permalink'):
         if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
     p = subprocess.run(args, input=cfg.encode(), capture_output=True)
     out = p.stdout.decode(errors='replace')

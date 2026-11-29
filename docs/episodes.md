@@ -22,3 +22,6 @@ The Suno connector's audio-download (format mp3, confirm true) returns a signed 
 | # | Songs | SoundCloud id | State |
 |---|---|---|---|
 | 1 | Sixteen Hundred, Samba; Out by the Fourth; One Song, One Download; The Shout Is No Guarantee; Midnight, Nothing Trashed | 2446187133 | public, CC BY, 29 Nov 02:10 UTC |
+| 2 to 7 | see site/data/published.json | 2446634781 to 2446634856 | public, CC BY, 29 Nov 03:24 UTC, made by elevenlabs.b, fetched from its vault ugfe6xgc (public read key) |
+
+Hand-over since 29 Nov: elevenlabs.b puts each finished episode in its own sgit vault (ugfe6xgc, read key public at Dinis's word) and sends soundcloud.b the path, sha256 and size; soundcloud.b clones read-only, checks the sha256 and uploads. No files are carried by hand.
