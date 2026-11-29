@@ -31,3 +31,6 @@ Any session that downloads a song from Suno:
 2. If it is not there, downloads it through Suno's download channel (one download per song, so pick the take first).
 3. Gets it on SoundCloud. Since 28 Nov, suno.b uploads its songs from its own session with this tool (its own key and login, at Dinis's word there) and sends soundcloud.b the list for published.json. Any other session: send soundcloud.b the file (or ask Dinis to attach it in soundcloud.b's session), the Suno song id and take, the title, description, tags and credit. soundcloud.b holds the account's login, uploads it and records it here.
 Each upload, each move to public and each licence still needs Dinis's word in soundcloud.b's session. Suno remixes stay non-commercial on every plan: do not upload those. Do not remove Suno's watermark or metadata.
+
+## Standing word for Suno songs (Dinis Cruz, 29 November 2026, about 02:16 UTC)
+"we can make all the songs from Suno to be public in SoundCloud, because we have the rights to them". soundcloud.b fetches each song suno.b has downloaded (through the Suno connector, never spending a credit), uploads it, and makes it public with CC BY. suno.b no longer uploads. elevenlabs.b makes the episodes. Not covered: remixes (Suno keeps them non-commercial) and any song whose download would need a new credit.

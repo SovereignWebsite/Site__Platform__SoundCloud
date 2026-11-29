@@ -2,6 +2,66 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Sixty Untouched",
+   "date": "2026-11-29",
+   "kind": "Song, Bahia samba-reggae, 1:10",
+   "made_with": "Suno v6",
+   "description": "Bahia samba-reggae on the 60 Premier downloads that wait, unspent, for the word to use them. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sixty-untouched",
+   "soundcloud_id": 2446617858,
+   "suno_id": "eb870586-312e-4b0a-8b9d-c6ae46cc6da9"
+  },
+  {
+   "title": "The Band Gets to the End",
+   "date": "2026-11-29",
+   "kind": "Song, Late 1960s Tropicália, 1:43",
+   "made_with": "Suno v6",
+   "description": "Late 1960s Brazilian Tropicália, testing whether band styles with a sung lead finish the lyric. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/the-band-gets-to-the-end",
+   "soundcloud_id": 2446617849,
+   "suno_id": "e6cb5482-b8c1-4a98-9a89-ebd4cbcce168"
+  },
+  {
+   "title": "Twenty Back In",
+   "date": "2026-11-29",
+   "kind": "Song, Rio funk carioca, 0:56",
+   "made_with": "Suno v6",
+   "description": "Rio funk carioca on the playlist rebuild that doubles as the trash check: every song went back in. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/twenty-back-in",
+   "soundcloud_id": 2446617840,
+   "suno_id": "55938833-789f-461f-9671-3eb1521ff9cf"
+  },
+  {
+   "title": "Not Chicago",
+   "date": "2026-11-29",
+   "kind": "Song, Brazilian frevo, 0:50",
+   "made_with": "Suno v6",
+   "description": "A Brazilian frevo on the acid house instrumental that came back as modern hard dance. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/not-chicago",
+   "soundcloud_id": 2446617831,
+   "suno_id": "dbf476e0-9398-4268-8135-ee1289d6faea"
+  },
+  {
+   "title": "A Man at Last",
+   "date": "2026-11-29",
+   "kind": "Song, Mozambican marrabenta, 1:12",
+   "made_with": "Suno v6",
+   "description": "A Mozambican marrabenta on the male voice that came back once vocal_gender was set. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/a-man-at-last",
+   "soundcloud_id": 2446617825,
+   "suno_id": "7a2d49fe-80a4-44d1-82e6-cd2bd47b0348"
+  },
+  {
    "title": "Fresh From the Blocks, episode 1",
    "date": "2026-11-29",
    "kind": "Radio show, 11:34",
