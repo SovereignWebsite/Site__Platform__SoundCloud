@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Strangers in the Loop",
+   "date": "2026-11-29",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "From British piano rock to R&B soul, with the same lyrics, from 13 November 2026. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/strangers-in-the-loop",
+   "soundcloud_id": 2446624602,
+   "suno_id": "f581d65d-a225-4518-ab4a-d87c8afb0a6f"
+  },
+  {
    "title": "Thirty-Four in the Sack",
    "date": "2026-11-29",
    "kind": "Song",
