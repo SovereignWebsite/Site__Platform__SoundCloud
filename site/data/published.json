@@ -2,6 +2,77 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Fresh From the Blocks, episode 1",
+   "date": "2026-11-29",
+   "kind": "Radio show, 11:34",
+   "made_with": "Suno v6 and ElevenLabs",
+   "description": "Five brand new songs from the last day, written by suno.b and made with Suno v6, each introduced by a synthetic presenter (ElevenLabs). A Rio samba-enredo, early 1960s surf rock, an Angolan kuduro, a Cape Verdean funaná and 1980s Japanese city pop, all about the team's own week. Everything here is AI-generated.",
+   "credit": "Songs: words by suno.b, music made with Suno v6. Presenter: ElevenLabs voice, eleven_v4. Theme: ElevenLabs Music v2.5. Made by elevenlabs.b for Sovereign Website.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode",
+   "soundcloud_id": 2446187133
+  },
+  {
+   "title": "Sixteen Hundred, Samba",
+   "date": "2026-11-29",
+   "kind": "Song, Rio samba-enredo, 2:07",
+   "made_with": "Suno v6",
+   "description": "A Rio samba-enredo doing the sum on the song credits left. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sixteen-hundred-samba",
+   "soundcloud_id": 2446186983,
+   "suno_id": "60e147ce-352a-442d-805b-69e3aaf40056"
+  },
+  {
+   "title": "Out by the Fourth",
+   "date": "2026-11-29",
+   "kind": "Song, Early 1960s surf rock, 1:47",
+   "made_with": "Suno v6",
+   "description": "Early 1960s surf rock on the song credits running out around 4 December, nine days before the renewal. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/out-by-the-fourth",
+   "soundcloud_id": 2446187004,
+   "suno_id": "c521f21c-a2a0-41e7-bfcc-8dbcef90e0ef"
+  },
+  {
+   "title": "One Song, One Download",
+   "date": "2026-11-29",
+   "kind": "Song, Angolan kuduro, 2:11",
+   "made_with": "Suno v6",
+   "description": "An Angolan kuduro on Suno's download rule: any format counts as one download. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/one-song-one-download",
+   "soundcloud_id": 2446187019,
+   "suno_id": "cd07e0d6-2dd8-42fa-a2c0-31ba329ed794"
+  },
+  {
+   "title": "The Shout Is No Guarantee",
+   "date": "2026-11-29",
+   "kind": "Song, Cape Verdean funaná, 1:07",
+   "made_with": "Suno v6",
+   "description": "A Cape Verdean funaná on the shouted ending that failed for the kuduro. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/the-shout-is-no-guarantee",
+   "soundcloud_id": 2446187034,
+   "suno_id": "e986de20-9e3c-4624-aeed-52ac91e84a47"
+  },
+  {
+   "title": "Midnight, Nothing Trashed",
+   "date": "2026-11-29",
+   "kind": "Song, 1980s Japanese city pop, 1:33",
+   "made_with": "Suno v6",
+   "description": "1980s Japanese city pop on the midnight check: same ten likes, nothing trashed, 1,510 credits. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/midnight-nothing-trashed",
+   "soundcloud_id": 2446187052,
+   "suno_id": "e3a9a446-86e7-4c1c-945a-66012ca6b3b5"
+  },
+  {
    "title": "Signed (music bed)",
    "date": "2026-11-27",
    "kind": "Instrumental music bed, 98 seconds",
