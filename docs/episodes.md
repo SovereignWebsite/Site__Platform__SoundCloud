@@ -28,3 +28,4 @@ Hand-over since 29 Nov: elevenlabs.b puts each finished episode in its own sgit 
 
 ## Covers (30 Nov 2026)
 One cover for the album and one for each episode, in the site's style: cream to sage paper, deep green #2f6b4f and near-black ink, one accent colour per episode, and motifs drawn from that episode's five song styles. The artwork is by GPT Image 2.6 through Higgsfield (8 images, 16 credits), with no text in it; the lettering is added afterwards in Inter by a script, so it is exact and the same on every cover. The 1600 px copies are on SoundCloud and in site/assets/covers/fresh-from-the-blocks/. The 3000 px masters, for podcast directories, are in the platform vault (rukac9a2) under covers/.
+| 8 | Thirty-Four in the Sack; Keep the Liked Ones; Tell Us Which Ones; Two More to Go; Episode Eight (the Christmas special) | 2447249283 | public, CC BY, 30 Nov 08:58 UTC, from vault ugfe6xgc, sha256 matched, in the album, cover added |
