@@ -6,6 +6,8 @@
   sc.py get <path>                 GET an API path (e.g. /me/tracks), JSON with share secrets redacted
   sc.py upload <file> <meta.json>  POST /tracks (multipart); meta: title, description, tag_list, sharing, artist, license (e.g. cc-by), artwork
   sc.py playlist <meta.json>       POST /playlists (JSON): title, description, sharing, playlist_type (album), track ids, tag_list, license
+  sc.py playlist-update <id> <meta.json>   PUT /playlists/<id> (JSON; track ids as strings)
+  sc.py playlist-delete <id>       DELETE /playlists/<id>
   sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
 The app's client ID and secret come from environment variables (names in SC_ID_VAR and SC_SECRET_VAR, default
@@ -116,6 +118,16 @@ elif cmd == 'playlist':
         'Content-Type': 'application/json', 'Accept': 'application/json; charset=utf-8'})
     try: print(json.dumps(redact(json.load(urllib.request.urlopen(req, timeout=120))), indent=1))
     except urllib.error.HTTPError as e: sys.exit(f'playlist refused: {e.code} {e.read().decode(errors="replace")[:300]}')
+elif cmd in ('playlist-update', 'playlist-delete'):
+    st = load(); pid = sys.argv[2]
+    if not pid.isdigit(): sys.exit('playlist id must be a number')
+    body = json.dumps({'playlist': json.load(open(sys.argv[3]))}).encode() if cmd == 'playlist-update' else None
+    req = urllib.request.Request(f'{API}/playlists/{pid}', data=body, method='PUT' if body else 'DELETE', headers={'Authorization': 'OAuth ' + access(st),
+        'Content-Type': 'application/json', 'Accept': 'application/json; charset=utf-8'})
+    try:
+        r = urllib.request.urlopen(req, timeout=120).read()
+        print(json.dumps(redact(json.loads(r)), indent=1) if r.strip() else 'ok')
+    except urllib.error.HTTPError as e: sys.exit(f'refused: {e.code} {e.read().decode(errors="replace")[:300]}')
 elif cmd == 'update':
     st = load(); tid, meta = sys.argv[2], json.load(open(sys.argv[3]))
     if not tid.isdigit(): sys.exit('track id must be a number')

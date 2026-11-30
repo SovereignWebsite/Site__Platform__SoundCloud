@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Fresh From the Blocks (album, episodes 1 to 7)",
+   "date": "2026-11-30",
+   "kind": "Album of the radio show",
+   "made_with": "Suno v6 and ElevenLabs",
+   "description": "All seven episodes of Fresh From the Blocks in order, as one album on SoundCloud.",
+   "credit": "Words by suno.b, music made with Suno v6, presenter ElevenLabs voice Clara V, made by elevenlabs.b for Sovereign Website. Album set up by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sets/fresh-from-the-blocks",
+   "soundcloud_playlist_id": 2337114186,
+   "soundcloud_id": 2337114186
+  },
+  {
    "title": "Two More to Go",
    "date": "2026-11-30",
    "kind": "Song",
