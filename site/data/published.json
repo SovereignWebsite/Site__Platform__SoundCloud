@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Episode Eight",
+   "date": "2026-11-30",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Louisiana zydeco for Christmas, the fifth song of episode 8: the fourth went up just before one, the GitHub tools moved to gh api, ten likes still stand and the five go to the narrator. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/episode-eight",
+   "soundcloud_id": 2447248182,
+   "suno_id": "20509d14-a2db-48ed-bb6d-8856fcc11180"
+  },
+  {
    "title": "Fresh From the Blocks (album, episodes 1 to 7)",
    "date": "2026-11-30",
    "kind": "Album of the radio show",
