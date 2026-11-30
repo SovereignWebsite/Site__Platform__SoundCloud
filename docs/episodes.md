@@ -25,3 +25,6 @@ The Suno connector's audio-download (format mp3, confirm true) returns a signed 
 | 2 to 7 | see site/data/published.json | 2446634781 to 2446634856 | public, CC BY, 29 Nov 03:24 UTC, made by elevenlabs.b, fetched from its vault ugfe6xgc (public read key) |
 
 Hand-over since 29 Nov: elevenlabs.b puts each finished episode in its own sgit vault (ugfe6xgc, read key public at Dinis's word) and sends soundcloud.b the path, sha256 and size; soundcloud.b clones read-only, checks the sha256 and uploads. No files are carried by hand.
+
+## Covers (30 Nov 2026)
+One cover for the album and one for each episode, in the site's style: cream to sage paper, deep green #2f6b4f and near-black ink, one accent colour per episode, and motifs drawn from that episode's five song styles. The artwork is by GPT Image 2.6 through Higgsfield (8 images, 16 credits), with no text in it; the lettering is added afterwards in Inter by a script, so it is exact and the same on every cover. The 1600 px copies are on SoundCloud and in site/assets/covers/fresh-from-the-blocks/. The 3000 px masters, for podcast directories, are in the platform vault (rukac9a2) under covers/.

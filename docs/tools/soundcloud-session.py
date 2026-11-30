@@ -8,6 +8,7 @@
   sc.py playlist <meta.json>       POST /playlists (JSON): title, description, sharing, playlist_type (album), track ids, tag_list, license
   sc.py playlist-update <id> <meta.json>   PUT /playlists/<id> (JSON; track ids as strings)
   sc.py playlist-delete <id>       DELETE /playlists/<id>
+  sc.py playlist-artwork <id> <image>   PUT /playlists/<id> with the image as artwork
   sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
 The app's client ID and secret come from environment variables (names in SC_ID_VAR and SC_SECRET_VAR, default
@@ -118,6 +119,15 @@ elif cmd == 'playlist':
         'Content-Type': 'application/json', 'Accept': 'application/json; charset=utf-8'})
     try: print(json.dumps(redact(json.load(urllib.request.urlopen(req, timeout=120))), indent=1))
     except urllib.error.HTTPError as e: sys.exit(f'playlist refused: {e.code} {e.read().decode(errors="replace")[:300]}')
+elif cmd == 'playlist-artwork':
+    st = load(); pid, img = sys.argv[2], sys.argv[3]
+    if not pid.isdigit(): sys.exit('playlist id must be a number')
+    cfg = 'header = "Authorization: OAuth %s"\nheader = "Accept: application/json; charset=utf-8"\n' % access(st)
+    p = subprocess.run(['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'PUT', f'{API}/playlists/{pid}', '-F', 'playlist[artwork_data]=@' + img], input=cfg.encode(), capture_output=True)
+    out = p.stdout.decode(errors='replace')
+    try: print(json.dumps(redact(json.loads(out)), indent=1))
+    except ValueError: print(out[:500])
+    if p.returncode: sys.exit('artwork failed: ' + p.stderr.decode(errors='replace')[:300])
 elif cmd in ('playlist-update', 'playlist-delete'):
     st = load(); pid = sys.argv[2]
     if not pid.isdigit(): sys.exit('playlist id must be a number')
@@ -135,6 +145,7 @@ elif cmd == 'update':
     args = ['curl', '-sS', '--fail-with-body', '--config', '-', '-X', 'PUT', f'{API}/tracks/{tid}']
     for k in ('title', 'description', 'tag_list', 'sharing', 'artist', 'license', 'permalink'):
         if meta.get(k): args += ['--form-string', f'track[{k}]={meta[k]}']
+    if meta.get('artwork'): args += ['-F', 'track[artwork_data]=@' + meta['artwork']]
     p = subprocess.run(args, input=cfg.encode(), capture_output=True)
     out = p.stdout.decode(errors='replace')
     try: print(json.dumps(redact(json.loads(out)), indent=1))
