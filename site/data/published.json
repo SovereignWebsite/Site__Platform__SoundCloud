@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "One for Nine",
+   "date": "2026-11-30",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Ghanaian highlife for Christmas, the first song of episode 9: episode 8's five went to the narrator, ten likes still stand, and the drafts wait for Dinis's word. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/one-for-nine",
+   "soundcloud_id": 2447547567,
+   "suno_id": "567931c7-1aa9-4cb3-8216-eef936d3b611"
+  },
+  {
    "title": "Fresh From the Blocks, episode 8",
    "date": "2026-11-30",
    "kind": "Radio show",
