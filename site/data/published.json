@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Three for Nine",
+   "date": "2026-12-01",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "A Swedish polska for Christmas, with nyckelharpa and sleigh bells, the third song of episode 9: Two for Nine went up, some green covers turned out not to be ours, and ten likes still stand. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/three-for-nine",
+   "soundcloud_id": 2447986278,
+   "suno_id": "90a8516e-ce1c-4ec0-80d9-0d20f9abe0f7"
+  },
+  {
    "title": "Two for Nine",
    "date": "2026-12-01",
    "kind": "Song",
