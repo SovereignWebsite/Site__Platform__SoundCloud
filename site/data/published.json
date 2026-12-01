@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Notícias de Portugal",
+   "date": "2026-12-01",
+   "kind": "Song, sung in European Portuguese",
+   "made_with": "Suno v6",
+   "description": "Pop português com guitarra portuguesa, cantado em português de Portugal, sobre as notícias do PrompTugal de 1 de dezembro de 2026. Portuguese pop with guitarra portuguesa, sung in European Portuguese, about the PrompTugal news of 1 December 2026: an Iberian bid for an EU AI gigafactory, Atomico's estimate of 910 million dollars of venture capital, Smartex in Porto and Brussels' proposed Quantum Act. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/noticias-de-portugal",
+   "soundcloud_id": 2448067878,
+   "suno_id": "4ead857f-48ad-4e06-88f9-312158908aa9"
+  },
+  {
    "title": "Three for Nine",
    "date": "2026-12-01",
    "kind": "Song",
