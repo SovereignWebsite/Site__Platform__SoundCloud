@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Eighteen Under",
+   "date": "2026-12-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "A Polish highland góral Christmas carol, the fifth song of episode 9 of Fresh From the Blocks. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/eighteen-under",
+   "soundcloud_id": 2448474246,
+   "suno_id": "f795f4a9-536b-497a-877a-c0d4356587e3"
+  },
+  {
    "title": "Ninety-Six in the Cupboard",
    "date": "2026-12-01",
    "kind": "Song",
