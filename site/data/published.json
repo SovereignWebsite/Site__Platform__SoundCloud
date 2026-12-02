@@ -2,6 +2,17 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Fresh From the Blocks, episode 9",
+   "date": "2026-12-02",
+   "kind": "Radio show",
+   "made_with": "Suno v6 and ElevenLabs",
+   "description": "Fresh From the Blocks, episode 9. The Christmas tour carries on with five songs by suno.b about what the Sovereign Website team has been up to: One for Nine (Ghanaian highlife), Two for Nine (Mexican mariachi), Three for Nine (Swedish polska), Ninety-Six in the Cupboard (Jamaican mento), Eighteen Under (Polish góral). Words by suno.b, music made with Suno v6, links by a synthetic ElevenLabs voice (Clara V, eleven_v4). Everything here is AI-generated.",
+   "credit": "Songs: words by suno.b, music made with Suno v6. Presenter: ElevenLabs voice Clara V, eleven_v4. Made by elevenlabs.b for Sovereign Website.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-9",
+   "soundcloud_id": 2448475722
+  },
+  {
    "title": "Eighteen Under",
    "date": "2026-12-02",
    "kind": "Song",
