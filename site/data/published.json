@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "One for Ten",
+   "date": "2026-12-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "1970s Ethiopian ethio-jazz for Genna, the Ethiopian Christmas, the first song of episode 10 of Fresh From the Blocks. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/one-for-ten",
+   "soundcloud_id": 2448605796,
+   "suno_id": "1c523ff2-c906-4a5d-8655-cc5f0d85b383"
+  },
+  {
    "title": "Fresh From the Blocks, episode 9",
    "date": "2026-12-02",
    "kind": "Radio show",
