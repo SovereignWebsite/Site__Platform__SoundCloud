@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Three for Ten",
+   "date": "2026-12-03",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "South African mbaqanga township jive for Christmas, the third song of episode 10 of Fresh From the Blocks. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/three-for-ten",
+   "soundcloud_id": 2449049082,
+   "suno_id": "5fb08bcc-9e05-44ca-929d-439fd0aa5122"
+  },
+  {
    "title": "Two for Ten",
    "date": "2026-12-02",
    "kind": "Song",
