@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Four for Ten",
+   "date": "2026-12-03",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "A Bavarian oompah brass band polka for Christmas, the fourth song of episode 10 of Fresh From the Blocks. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/four-for-ten",
+   "soundcloud_id": 2449180863,
+   "suno_id": "8315da53-47ef-4fc4-9e70-6247161b7902"
+  },
+  {
    "title": "Three for Ten",
    "date": "2026-12-03",
    "kind": "Song",
