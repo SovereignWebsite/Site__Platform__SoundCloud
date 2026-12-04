@@ -8,6 +8,7 @@
   sc.py playlist <meta.json>       POST /playlists (JSON): title, description, sharing, playlist_type (album), track ids, tag_list, license
   sc.py playlist-update <id> <meta.json>   PUT /playlists/<id> (JSON; track ids as strings)
   sc.py playlist-delete <id>       DELETE /playlists/<id>
+  sc.py track-delete <id>          DELETE /tracks/<id>
   sc.py playlist-artwork <id> <image>   PUT /playlists/<id> with the image as artwork
   sc.py update <id> <meta.json>    PUT /tracks/<id>; same fields as upload, without the audio (e.g. {"sharing": "public"})
 
@@ -137,6 +138,13 @@ elif cmd in ('playlist-update', 'playlist-delete'):
     try:
         r = urllib.request.urlopen(req, timeout=120).read()
         print(json.dumps(redact(json.loads(r)), indent=1) if r.strip() else 'ok')
+    except urllib.error.HTTPError as e: sys.exit(f'refused: {e.code} {e.read().decode(errors="replace")[:300]}')
+elif cmd == 'track-delete':
+    st = load(); tid = sys.argv[2]
+    if not tid.isdigit(): sys.exit('track id must be a number')
+    req = urllib.request.Request(f'{API}/tracks/{tid}', method='DELETE', headers={'Authorization': 'OAuth ' + access(st),
+        'Accept': 'application/json; charset=utf-8'})
+    try: urllib.request.urlopen(req, timeout=120).read(); print('ok')
     except urllib.error.HTTPError as e: sys.exit(f'refused: {e.code} {e.read().decode(errors="replace")[:300]}')
 elif cmd == 'update':
     st = load(); tid, meta = sys.argv[2], json.load(open(sys.argv[3]))
