@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "The Five-Hour Nap",
+   "date": "2026-12-04",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "A Madeiran bailinho Christmas folk dance with Portuguese cavaquinho, the first song of episode 11 of Fresh From the Blocks. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/the-five-hour-nap",
+   "soundcloud_id": 2449785975,
+   "suno_id": "2be99973-ef62-4ebf-8974-5b09b67ee9eb"
+  },
+  {
    "title": "Fresh From the Blocks, episode 10",
    "date": "2026-12-03",
    "kind": "Radio show",
