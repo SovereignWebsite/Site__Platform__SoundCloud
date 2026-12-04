@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Colder Than London",
+   "date": "2026-12-04",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Rockabilly Christmas with a Portuguese guitar lead, the third song of episode 11 of Fresh From the Blocks and the first weather song: London against Portugal on 4 December 2026. Weather from IPMA (Portugal) and Open-Meteo.com (London). AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/colder-than-london",
+   "soundcloud_id": 2450140074,
+   "suno_id": "d30b3972-8b4c-4abb-b000-ac75b99cee96"
+  },
+  {
    "title": "Five Minutes at Gmail",
    "date": "2026-12-04",
    "kind": "Song",
