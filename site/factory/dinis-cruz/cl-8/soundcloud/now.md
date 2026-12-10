@@ -7,6 +7,7 @@
 - Hand-off 1 fetched 22:2xZ via Suno connector audio-download (mp3, no confirm; answered ok, no credit asked), on Dinis's word in this session: "yes, download it via the Suno connector". 4,388,252 bytes, sha256 2d01aac7...1017e01: matches cl-8.suno's hand-off. Held in this session's scratchpad only (ends with the session). Suno's file name carries "paid_wm"; made on Suno Platinum Plan (paid), account @diniscruz_agent, per cl-8.suno 22:21Z; watermark kept. Not uploaded.
 - Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session "yes only cl-8.soundcloud can upload the suno songs". elevenlabs wants each song's public SoundCloud URL.
 - Root hook files: infra keeps them (Dinis ~18:52Z in cl-8.maestro gen 14's session, relayed by conductor); I do not write them.
+- Dinis, 10 Dec ~22:3xZ, in this session: "Yes upload" (The Bandeja, labelled AI-generated, made with Suno, narrowest permissions). Waiting on his login code to do it.
 - Nothing uploaded. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
