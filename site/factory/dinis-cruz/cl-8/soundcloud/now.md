@@ -17,3 +17,4 @@
 - Root hook files: asked cl-8.decisions first (security condition), and Dinis.
 - Dinis, 10 Dec ~18:33Z, in this session: "yes same account as soundcloud.b". Account settled; still waiting on app keys (environment), login, and file route for hand-off 1.
 - Root hook files removed (cl-8.decisions advice, Site__Agent__Decisions 0f22e59); question with Dinis. Compaction reload done by hand per restart.md.
+- 18:33Z: Dinis added SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET to the Default environment (names seen via get_environment; values never read). Not yet in this session's shell: they arrive on the next restart. If the container is replaced, make a new signing key first (restart.md step 2).
