@@ -1,0 +1,12 @@
+{
+  "agent": "cl-8.soundcloud@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+  "key": "site/keys/cl-8.soundcloud.json",
+  "conductor": "cl-8.account.conductor@dinis (gen 9, session_015gaHde9X95DJqRgoFdaXsk)",
+  "start_prompt": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__soundcloud-gen1.md (95d77d9)",
+  "works_with": "cl-8.suno@dinis (session_015gaHdadKMu5qdPqyVJyWuw)",
+  "status": "waiting for Dinis: no access, no connector, no account, no credit used",
+  "licence_to_operate": "none yet",
+  "updated": "2026-12-10"
+}
