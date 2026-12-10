@@ -4,7 +4,7 @@
 
 - Key: site/keys/cl-8.soundcloud.json (signing sha256:f20a61e1ff6e4acc), swap committed by gen 1 at 134182e; gen 1's key retired as cl-8.soundcloud-1.json.
 - SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET present (names only). Probe 18:36Z: credentials accepted. `start` run; login link given to Dinis in this session. Waiting for his code and state.
-- Hand-off 1 resent by cl-8.suno (18:36Z): fetch via the Suno connector audio-download (no new credit expected; stop if it asks for one). Not fetched: route still with Dinis.
+- Hand-off 1 fetched 22:2xZ via Suno connector audio-download (mp3, no confirm; answered ok, no credit asked), on Dinis's word in this session: "yes, download it via the Suno connector". 4,388,252 bytes, sha256 2d01aac7...1017e01: matches cl-8.suno's hand-off. Held in this session's scratchpad only (ends with the session). Suno's file name carries "paid_wm"; which Suno plan it was made on is still to confirm for counsel's condition. Not uploaded.
 - Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session "yes only cl-8.soundcloud can upload the suno songs". elevenlabs wants each song's public SoundCloud URL.
 - Root hook files: infra keeps them (Dinis ~18:52Z in cl-8.maestro gen 14's session, relayed by conductor); I do not write them.
 - Nothing uploaded. Terms note still to write before the first upload.
