@@ -29,9 +29,27 @@
   "access": "push"
  },
  "working_repositories": [
-  {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "role": "read only: start prompt", "access": "read", "push_needed": false},
-  {"repo": "SovereignWebsite/Site__Agent__Suno", "branch": "dev", "role": "read only: suno wake and hand-off", "access": "read", "push_needed": false},
-  {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "read only: setup.json form, compact hook", "access": "read", "push_needed": false}
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "read only: start prompt",
+   "access": "read",
+   "push_needed": false
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Suno",
+   "branch": "dev",
+   "role": "read only: suno wake and hand-off",
+   "access": "read",
+   "push_needed": false
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "read only: setup.json form, compact hook",
+   "access": "read",
+   "push_needed": false
+  }
  ],
  "key": {
   "file": "site/keys/cl-8.soundcloud.json",
@@ -39,9 +57,9 @@
   "signing_fingerprint": "sha256:e468edc95d7f9871"
  },
  "title": "<health> <activity> ☁️ cl-8.soundcloud@dinis (gen 1)",
- "wake": "none yet; woken by cl-8.suno's hand-off, cl-8.elevenlabs, the round or Dinis",
+ "wake": "none of my own; woken by cl-8.suno's hand-off of each best take (one every 8 hours, so about 21 a week), by cl-8.elevenlabs (an album or episode every 5 songs), by the round or by Dinis",
  "budget": {
-  "owner": "to be named by Dinis",
+  "owner": "Dinis Cruz",
   "limit": "to be named by Dinis; nothing spent until then",
   "paid_tools": [
    "SoundCloud: plan to be named by Dinis (no account used yet)",
@@ -57,7 +75,10 @@
   "after_compaction": "tools/after-compact.sh prints what to reload: CLAUDE.md, restart.md top, now.md top, setup.json, role.md",
   "handover_file": "restart.md"
  },
- "licence": {"file": "", "commit": ""},
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
  "credentials_used": {
   "used": [
    "GitHub (session source, push to Site__Platform__SoundCloud dev; read clones of other repositories)",
@@ -72,5 +93,5 @@
  "cell_map": [],
  "role_file": "role.md next to this file",
  "compact_hook": ".claude/settings.json and tools/after-compact.sh at this repository's root (copied from Site__Agent__JML)",
- "updated_at": "2026-12-10T18:26Z"
+ "updated_at": "2026-12-10T18:29Z"
 }
