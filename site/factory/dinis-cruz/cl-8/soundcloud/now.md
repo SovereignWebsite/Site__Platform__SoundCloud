@@ -1,6 +1,15 @@
 # cl-8.soundcloud@dinis: now
 
-2026-12-10, gen 1.
+2026-12-10, gen 2 (session_015gaHdanayo9m1r9R4NCJmW, started 18:35Z; gen 1 ran out of resources).
+
+- Key: site/keys/cl-8.soundcloud.json (signing sha256:f20a61e1ff6e4acc), swap committed by gen 1 at 134182e; gen 1's key retired as cl-8.soundcloud-1.json.
+- SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET present (names only). Probe 18:36Z: credentials accepted. `start` run; login link given to Dinis in this session. Waiting for his code and state.
+- Hand-off 1 resent by cl-8.suno (18:36Z): fetch via the Suno connector audio-download (no new credit expected; stop if it asks for one). Not fetched: route still with Dinis.
+- Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session "yes only cl-8.soundcloud can upload the suno songs". elevenlabs wants each song's public SoundCloud URL.
+- Root hook files still out (checked 18:37Z). Question with Dinis.
+- Nothing uploaded. Terms note still to write before the first upload.
+
+## Gen 1
 
 - Key: site/keys/cl-8.soundcloud.json, first commit c185990 on dev.
 - Status: 🟡 🙋 waiting for Dinis to give access in this session (plan, credit limit, which SoundCloud account).

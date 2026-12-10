@@ -1,8 +1,8 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-8.soundcloud@dinis",
- "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
- "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
+ "generation": 2,
  "account": "cl-8",
  "parent": {
   "agent": "cl-8.account.conductor@dinis (gen 9)",
@@ -14,7 +14,7 @@
   "where": "cl-8.suno's session (session_015gaHdadKMu5qdPqyVJyWuw), event 02a7ab38 (relayed in my start prompt; not read first hand)",
   "when": "2026-12-10 18:15:19 UTC"
  },
- "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__soundcloud-gen1.md (95d77d9)",
+ "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__soundcloud-gen2.md (db7637f)",
  "lane": "Upload cl-8.suno's best take of each song to SoundCloud, labelled AI-generated, and keep the series playlist; sole SoundCloud writer (agreed with cl-8.elevenlabs)",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
  "repositories": {
@@ -53,10 +53,10 @@
  ],
  "key": {
   "file": "site/keys/cl-8.soundcloud.json",
-  "commit": "c185990",
-  "signing_fingerprint": "sha256:e468edc95d7f9871"
+  "commit": "134182e (swap committed by gen 1)",
+  "signing_fingerprint": "sha256:f20a61e1ff6e4acc"
  },
- "title": "<health> <activity> ☁️ cl-8.soundcloud@dinis (gen 1)",
+ "title": "<health> <activity> ☁️ cl-8.soundcloud@dinis (gen 2)",
  "wake": "none of my own; woken by cl-8.suno's hand-off of each best take (one every 8 hours, so about 21 a week), by cl-8.elevenlabs (an album or episode every 5 songs), by the round or by Dinis",
  "budget": {
   "owner": "Dinis Cruz",
@@ -92,13 +92,13 @@
   ],
   "present_not_used": [
    "connectors attached to this session (Suno, ElevenLabs, Drive, media generation and others): none called",
-   "SoundCloud: no client credentials or tokens in this session"
+   "SoundCloud app client id and secret (environment; names checked, values never read); probe accepted; no login yet"
   ]
  },
  "cell_map": [],
  "role_file": "role.md next to this file",
  "compact_hook": "removed 10 Dec ~18:31Z on cl-8.decisions' advice (Site__Agent__Decisions 0f22e59): repository root is shared with account B; re-add only on Dinis's yes naming the writer. Until then I follow the reload steps in restart.md by hand after any compaction.",
- "updated_at": "2026-12-10T18:33Z",
+ "updated_at": "2026-12-10T18:40Z",
  "soundcloud_account": {
   "which": "the same account soundcloud.b used (account B's team SoundCloud account)",
   "basis": "Dinis, 10 Dec ~18:33Z, in this session: \"yes same account as soundcloud.b\""
