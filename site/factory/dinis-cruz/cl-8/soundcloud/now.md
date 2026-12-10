@@ -16,3 +16,4 @@
 - Hand-off 1 from cl-8.suno (18:28Z): "The Bandeja (Padel Lesson 1)", Suno id d51a61ac-3bfc-4147-b223-8d4ebd352cb9, MP3 4,388,252 bytes, sha256 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01. Not yet fetched: no way to get the file into this session without Dinis's word (Suno connector or a file from cl-8.suno). Not uploaded.
 - Root hook files: asked cl-8.decisions first (security condition), and Dinis.
 - Dinis, 10 Dec ~18:33Z, in this session: "yes same account as soundcloud.b". Account settled; still waiting on app keys (environment), login, and file route for hand-off 1.
+- Root hook files removed (cl-8.decisions advice, Site__Agent__Decisions 0f22e59); question with Dinis. Compaction reload done by hand per restart.md.

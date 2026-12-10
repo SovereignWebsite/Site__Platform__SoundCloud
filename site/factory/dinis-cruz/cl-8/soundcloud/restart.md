@@ -11,4 +11,4 @@ For the next generation.
 ## Recycle and compaction
 
 - Recycle mark: 380k context tokens (get_session context_usage). Then write the hand-over in this file and now.md and ask the conductor for the next generation. If Dinis is actively working with me, do not recycle; rely on compaction.
-- After compaction, the SessionStart hook (.claude/settings.json, tools/after-compact.sh) prints what to reload: CLAUDE.md, this file's top, now.md top, setup.json, role.md. Note the compaction (time, tokens before and after) in now.md.
+- After compaction (no hook for now; root files removed on cl-8.decisions' advice until Dinis names a writer): reload CLAUDE.md, this file, now.md top, setup.json, role.md, and note the compaction (time, tokens before and after) in now.md.
