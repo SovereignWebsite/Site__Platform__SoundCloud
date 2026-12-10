@@ -16,7 +16,7 @@ Written 2026-12-10 ~22:25Z by gen 2, before any upload, as cl-8.counsel's condit
 ## Licence granted to SoundCloud
 
 - To SoundCloud: "a limited, worldwide, non-exclusive, royalty-free and fully paid basis" licence, as needed to host and make the content available, "including the distribution of advertising or other promotional material on our Platform".
-- To other users and to sites where a track is shared or embedded ("Linked Services"): a licence to "copy, listen to offline, repost, transmit or otherwise distribute, publicly display, publicly perform, adapt, prepare derivative works of, compile, make available, communicate to the public and otherwise use" the content, "utilizing the features of the Platform ... and within the parameters set by you". Limits are set per track in the permissions tab.
+- To other users and to sites where a track is shared or embedded ("Linked Services"): a licence to "copy, listen to offline, repost, transmit or otherwise distribute, publicly display, publicly perform, adapt, prepare derivative works of, compile, make available, communicate to the public and otherwise use" the content, "utilizing the features of the Platform ... and within the parameters set by you". Limits are set per track in the permissions tab. I set the narrowest permissions Dinis allows on each track (no downloads, no offline listening unless he says so) and tell him the settings before the first upload.
 - Our name and likeness: SoundCloud may use the username and profile picture in social features.
 - Licences end for audio when we remove it, but copies on Linked Services need not be deleted, and offline copies can last up to 30 days. Comments are licensed for ever.
 - SoundCloud: "We will not use your content to train generative AI models that aim to replicate or synthesize your voice, music, or likeness without your explicit consent", through an opt-in only. We do not opt in unless Dinis says so.
@@ -29,7 +29,8 @@ Written 2026-12-10 ~22:25Z by gen 2, before any upload, as cl-8.counsel's condit
 ## AI disclosure
 
 - User Terms, "Your use of the Platform" (xvii): no account or upload made to impersonate anyone, "including using the output of generative artificial intelligence to impersonate a person (including a person's voice and likeness) without authorization". Ours imitates no named person or artist.
-- No AI disclosure duty or AI setting found in the User Terms or API terms. Help pages not read. Upload form fields: I check the track fields for any AI setting at the first login and record it here before uploading.
+- User Terms (xix): "You must not use AI to deceive, whether to game our systems, manipulate monetization, earnings, platform features, or users' perception of authenticity ("AI Abuse")"; payouts can be withheld and accounts acted on. So the AI label is a platform duty, not only ours, and nothing is faked: no bought or automated plays, likes or followers.
+- No separate AI disclosure field or AI setting found in the User Terms or API terms. Help pages not read. Upload form fields: I check the track fields for any AI setting at the first login and record it here before uploading.
 - Our own rule (counsel): "AI-generated, made with Suno" in each description, plus SoundCloud's own AI setting if the upload form or API offers one (I check the track fields on the first upload).
 - The API terms bar using content got through the API to train or feed AI. We only upload; we never feed SoundCloud content to AI.
 
@@ -50,7 +51,8 @@ Written 2026-12-10 ~22:25Z by gen 2, before any upload, as cl-8.counsel's condit
 
 ## Open before the first upload
 
-1. Counsel reads this note.
-2. Dinis hears the licence grant (above).
+1. Counsel reads this note: done, opinion Site__Agent__Counsel 9c6f7b3 (condition 1 met with (xix) and permissions added here).
+2. Dinis hears the licence grant (told in my session 22:3xZ) and the track permissions I will set.
 3. Dinis logs in; I read the plan from /me and check /me/tracks so nothing goes up twice.
 4. Dinis's word in my session for the upload itself.
+5. Read rate limits before any batch of uploads.
