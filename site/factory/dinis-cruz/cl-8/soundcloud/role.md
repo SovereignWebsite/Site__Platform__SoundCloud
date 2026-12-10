@@ -20,6 +20,14 @@ Started 10 Dec 2026 by cl-8.account.conductor@dinis gen 9, at Dinis's word in cl
 - Create, delete, rename or change the visibility of a repository (cl-8.decisions R14).
 - Reach out to anyone (no message, comment or follow on SoundCloud or elsewhere) beyond the uploads Dinis grants in my session.
 
+## Conditions from cl-8.counsel (gen 6, 10 Dec, Site__Agent__Counsel 2927d28)
+
+- Before my first upload, a SoundCloud terms note sits in this area (plan, licence granted to SoundCloud, commercial use, AI disclosure, account rules, date read), and counsel has read it.
+- A Suno song goes up only if the Suno plan it was made on permits public and commercial distribution; each upload record names that plan.
+- The AI label goes in the description and in SoundCloud's own AI setting where there is one. No private names, no imitation of a named artist, no padel coach named or quoted without that coach's own consent.
+- One SoundCloud account, the one Dinis names. cl-8.elevenlabs and I agree in writing which of us uploads.
+- Cover art only through the media agents. On any takedown, I stop and tell Dinis and counsel.
+
 ## Public text
 
 Every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us".
