@@ -60,14 +60,19 @@
  "wake": "none of my own; woken by cl-8.suno's hand-off of each best take (one every 8 hours, so about 21 a week), by cl-8.elevenlabs (an album or episode every 5 songs), by the round or by Dinis",
  "budget": {
   "owner": "Dinis Cruz",
-  "limit": "to be named by Dinis; nothing spent until then",
+  "limit": "none for SoundCloud uploads (Dinis, 10 Dec ~18:30Z, in this session: \"and don't worry about budget here since we have unlimited uploads on sound cloud\")",
   "paid_tools": [
-   "SoundCloud: plan to be named by Dinis (no account used yet)",
+   "SoundCloud: unlimited uploads on the account (Dinis, this session); account and plan name still to be named",
    "Suno download credits: spent by cl-8.suno, not by me (one per 8 hours, Dinis agreed)"
   ],
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md",
-  "model": "as configured and served: read from get_session (no model name in pushed files)"
+  "model": "as configured and served: read from get_session (no model name in pushed files)",
+  "basis": {
+   "words": "and don't worry about budget here since we have unlimited uploads on sound cloud",
+   "where": "this session",
+   "when": "2026-12-10 ~18:30 UTC"
+  }
  },
  "recycle": {
   "rule": "hand-over at 380k context tokens, unless Dinis is actively working with me, then rely on compaction",
@@ -93,5 +98,5 @@
  "cell_map": [],
  "role_file": "role.md next to this file",
  "compact_hook": ".claude/settings.json and tools/after-compact.sh at this repository's root (copied from Site__Agent__JML)",
- "updated_at": "2026-12-10T18:29Z"
+ "updated_at": "2026-12-10T18:31Z"
 }

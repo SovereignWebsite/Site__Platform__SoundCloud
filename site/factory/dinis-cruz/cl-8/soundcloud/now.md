@@ -12,3 +12,4 @@
 - Cost (get_session, 2026-12-10 18:24Z): context 147,161 tokens; cost_usd 2.11; paid tools: none used.
 - Pre-push scan (2026-12-10 18:27Z): staged diff searched for private key blocks, GitHub, AWS and API tokens, client_secret and access_token values: no match.
 - LtO: JML pass (Site__Agent__JML b888bb6); accountant pass (estimate 25 to 34 USD a week; week-one actual to compare). Security, ABP pending.
+- Dinis, 10 Dec ~18:30Z, in this session: "and don't worry about budget here since we have unlimited uploads on sound cloud". Budget owner Dinis Cruz; no upload limit. Still needed from Dinis: which account, the app keys and login, plan yes, and the root hook files yes or no.
