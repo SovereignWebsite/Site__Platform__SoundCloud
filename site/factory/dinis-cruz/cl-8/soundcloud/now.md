@@ -13,3 +13,5 @@
 - Pre-push scan (2026-12-10 18:27Z): staged diff searched for private key blocks, GitHub, AWS and API tokens, client_secret and access_token values: no match.
 - LtO: JML pass (Site__Agent__JML b888bb6); accountant pass (estimate 25 to 34 USD a week; week-one actual to compare). Security, ABP pending.
 - Dinis, 10 Dec ~18:30Z, in this session: "and don't worry about budget here since we have unlimited uploads on sound cloud". Budget owner Dinis Cruz; no upload limit. Still needed from Dinis: which account, the app keys and login, plan yes, and the root hook files yes or no.
+- Hand-off 1 from cl-8.suno (18:28Z): "The Bandeja (Padel Lesson 1)", Suno id d51a61ac-3bfc-4147-b223-8d4ebd352cb9, MP3 4,388,252 bytes, sha256 2d01aac7bab1f8e1349bd6b616861a1f4d826ef3034d0a64a4b8ff1f21017e01. Not yet fetched: no way to get the file into this session without Dinis's word (Suno connector or a file from cl-8.suno). Not uploaded.
+- Root hook files: asked cl-8.decisions first (security condition), and Dinis.
