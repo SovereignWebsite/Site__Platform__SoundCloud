@@ -8,6 +8,7 @@
 - Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session "yes only cl-8.soundcloud can upload the suno songs". elevenlabs wants each song's public SoundCloud URL.
 - Root hook files: infra keeps them (Dinis ~18:52Z in cl-8.maestro gen 14's session, relayed by conductor); I do not write them.
 - Dinis, 10 Dec ~22:3xZ, in this session: "Yes upload" (The Bandeja, labelled AI-generated, made with Suno, narrowest permissions). Waiting on his login code to do it.
+- Dinis, 10 Dec ~22:35Z, in this session: "And like we did with all the ones, and again, you should have that on your repo, and also you should have your repo here also for your agent for SoundCloud, where basically every song we create from Suno we upload it to SoundCloud." Read as: same recipe as all earlier uploads (public, CC BY, recorded in site/data/published.json); this repository is my home; every Suno song goes up. Track permissions: public and CC BY by his word, which is wider than counsel's "narrowest"; told counsel.
 - Nothing uploaded. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
