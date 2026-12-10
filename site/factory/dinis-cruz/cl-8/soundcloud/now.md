@@ -6,7 +6,7 @@
 - SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET present (names only). Probe 18:36Z: credentials accepted. `start` run; login link given to Dinis in this session. Waiting for his code and state.
 - Hand-off 1 resent by cl-8.suno (18:36Z): fetch via the Suno connector audio-download (no new credit expected; stop if it asks for one). Not fetched: route still with Dinis.
 - Relayed by gen 1 from cl-8.elevenlabs (not first hand): Dinis said ~18:30Z in that session "yes only cl-8.soundcloud can upload the suno songs". elevenlabs wants each song's public SoundCloud URL.
-- Root hook files still out (checked 18:37Z). Question with Dinis.
+- Root hook files: infra keeps them (Dinis ~18:52Z in cl-8.maestro gen 14's session, relayed by conductor); I do not write them.
 - Nothing uploaded. Terms note still to write before the first upload.
 
 ## Gen 1

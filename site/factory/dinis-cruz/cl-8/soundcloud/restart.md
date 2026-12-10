@@ -11,4 +11,5 @@ For the next generation.
 ## Recycle and compaction
 
 - Recycle mark: 380k context tokens (get_session context_usage). Then write the hand-over in this file and now.md and ask the conductor for the next generation. If Dinis is actively working with me, do not recycle; rely on compaction.
-- After compaction (no hook for now; root files removed on cl-8.decisions' advice until Dinis names a writer): reload CLAUDE.md, this file, now.md top, setup.json, role.md, and note the compaction (time, tokens before and after) in now.md.
+- Root hook files (.claude/settings.json, tools/after-compact.sh) are infra's (cl-8.factory) to keep: Dinis, 10 Dec ~18:52Z, in cl-8.maestro gen 14's session, relayed by my conductor: "yes, infra keeps the root files". I never write them.
+- After compaction, until infra's hook is in place: reload CLAUDE.md, this file, now.md top, setup.json, role.md, and note the compaction (time, tokens before and after) in now.md.
