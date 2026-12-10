@@ -1,0 +1,18 @@
+{
+  "agent": "cl-8.soundcloud@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+  "status": "retired",
+  "fingerprint": "sha256:891b40f9ce7c1c17",
+  "signing_fingerprint": "sha256:e468edc95d7f9871",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDarPVrxj2PGKPJYPVhQOpNRCjEuHUudX/l/6/UWFrrCn3hLLjJqKwbImL3IiIUZ43E8M5pp8oOqR90bdHSH3Wo=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAl1QSXcgL+pB+BhbfBVWc\nTSun8fbpQrCPlqNvGEJPfeqHp27gYwewlSJy/3+uMnqqokOwZwPRn7YbvkvyHHAa\nmi8Mtm3zioYRKyWR3dwLB3El/JHKHdQPCwvggy5OHpizlGAfOKPouJRN3uBXeZ4Z\nODuRdzIOe61CgupbW8Wf3orR2z0KgztaiJUR9EMV82KhQ/89Ed9ygE10kIP18ulD\njPbQYzDcdOUU8RU6CDUB6paWqFlj/89Cir+HLYQagiefevKCt4Yu6ICuleXOty7Q\nMU8gTZaYfHXvajyyKpS+ozrzV/QNJNOBExCiA0NHlYRxxmdBPx7No63AHurrJZLs\neCCPK95wX437NPKhIdt1JZc3/cSCYgUGYBNkWcpLrAx0k3AmzTgnyQoYFFFN/MZ2\napd+YhXxwK4zosxMjrzxOtRUyZ/dbmSqsig2Zx+sGLawFSNtJObbx4SH4PHKa5H6\nb53Ip2bEehKJxOiKo+Sd5ukO5YnmQOVAuNI+d6cyY7KEL1utEr0+zySHCvb52l/R\nCmqlR422DC8Lmay4noH9eVekyUVIiJAux74kP58qGmkLkJ5sgdK3BGvwylV7dmu7\njvzn4d2AYWlrUoSmUV4SVyzVQEvw8f3e2TI4nYY/gmPQmRXlrftg0g79NZNhUV54\ndX1l0PiUQYVRFjOfuvsROQcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENqs9WvGPY8Yo8lg9WFA6k1EKMS4d\nS51f+X/r9RYWusKfeEsuMmorBsiYvciIhRnjcTwzmmnyg6pH3Rt0dIfdag==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-soundcloud-sovereignwebsite",
+    "fingerprint": "sha256:891b40f9ce7c1c17",
+    "signing_fingerprint": "sha256:e468edc95d7f9871"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10: gen 1 session out of resources; gen 2 key at site/keys/cl-8.soundcloud.json"
+}
