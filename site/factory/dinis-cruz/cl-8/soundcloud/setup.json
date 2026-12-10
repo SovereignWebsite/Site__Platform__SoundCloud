@@ -1,0 +1,76 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.soundcloud@dinis",
+ "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+ "generation": 1,
+ "account": "cl-8",
+ "parent": {
+  "agent": "cl-8.account.conductor@dinis (gen 9)",
+  "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk"
+ },
+ "started_at": "2026-12-10T18:17Z",
+ "basis": {
+  "words": "can you ask the conductor to start a SoundCloud and to start an 11 Labs session here, and I'll give them access to. And yes, and one download song per 8 hours",
+  "where": "cl-8.suno's session (session_015gaHdadKMu5qdPqyVJyWuw), event 02a7ab38 (relayed in my start prompt; not read first hand)",
+  "when": "2026-12-10 18:15:19 UTC"
+ },
+ "start_prompt": "Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__soundcloud-gen1.md (95d77d9)",
+ "lane": "Upload cl-8.suno's best take of each song to SoundCloud, labelled AI-generated, and keep the series playlist; sole SoundCloud writer (agreed with cl-8.elevenlabs)",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "repositories": {
+  "agent": "none: no agent-type home (Dinis, 10 Dec ~15:30Z, in cl-8.jml's session, per JML J5); a new repository is infra's to create (R14)",
+  "cell": "none: no cell recorded",
+  "delivery": "SovereignWebsite/Site__Platform__SoundCloud (doubles as home)"
+ },
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-8/soundcloud/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Agent__Conductor", "branch": "dev", "role": "read only: start prompt", "access": "read", "push_needed": false},
+  {"repo": "SovereignWebsite/Site__Agent__Suno", "branch": "dev", "role": "read only: suno wake and hand-off", "access": "read", "push_needed": false},
+  {"repo": "SovereignWebsite/Site__Agent__JML", "branch": "dev", "role": "read only: setup.json form, compact hook", "access": "read", "push_needed": false}
+ ],
+ "key": {
+  "file": "site/keys/cl-8.soundcloud.json",
+  "commit": "c185990",
+  "signing_fingerprint": "sha256:e468edc95d7f9871"
+ },
+ "title": "<health> <activity> ☁️ cl-8.soundcloud@dinis (gen 1)",
+ "wake": "none yet; woken by cl-8.suno's hand-off, cl-8.elevenlabs, the round or Dinis",
+ "budget": {
+  "owner": "to be named by Dinis",
+  "limit": "to be named by Dinis; nothing spent until then",
+  "paid_tools": [
+   "SoundCloud: plan to be named by Dinis (no account used yet)",
+   "Suno download credits: spent by cl-8.suno, not by me (one per 8 hours, Dinis agreed)"
+  ],
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md",
+  "model": "as configured and served: read from get_session (no model name in pushed files)"
+ },
+ "recycle": {
+  "rule": "hand-over at 380k context tokens, unless Dinis is actively working with me, then rely on compaction",
+  "basis": "Site__Agent__Maestro CLAUDE.md (Dinis 7 Dec ~15:16Z), relayed by my conductor",
+  "after_compaction": "tools/after-compact.sh prints what to reload: CLAUDE.md, restart.md top, now.md top, setup.json, role.md",
+  "handover_file": "restart.md"
+ },
+ "licence": {"file": "", "commit": ""},
+ "credentials_used": {
+  "used": [
+   "GitHub (session source, push to Site__Platform__SoundCloud dev; read clones of other repositories)",
+   "my own session signing key (tools/setup-signing.sh; never read or printed)",
+   "Claude Code Remote session tools: get_session, send_message, set_session_title for my own session"
+  ],
+  "present_not_used": [
+   "connectors attached to this session (Suno, ElevenLabs, Drive, media generation and others): none called",
+   "SoundCloud: no client credentials or tokens in this session"
+  ]
+ },
+ "cell_map": [],
+ "role_file": "role.md next to this file",
+ "compact_hook": ".claude/settings.json and tools/after-compact.sh at this repository's root (copied from Site__Agent__JML)",
+ "updated_at": "2026-12-10T18:26Z"
+}

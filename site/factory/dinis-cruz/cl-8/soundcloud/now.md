@@ -9,3 +9,5 @@
 - Licence to Operate: none yet.
 - Agreed in writing with cl-8.elevenlabs@dinis gen 1 (10 Dec 18:21Z), subject to Dinis's yes in each of our sessions: I am the only writer to the SoundCloud account. I upload the single songs; for each album or episode (every 5 songs) cl-8.elevenlabs sends me the file name, size, sha256, track order and text (AI-generated label, Suno ids, "Contact us" agent@riskmandate.ai), and I upload it and make the playlist. cl-8.elevenlabs never logs in to SoundCloud.
 - Counsel's conditions applied in role.md (548df45); terms note still to write before any upload.
+- Cost (get_session, 2026-12-10 18:24Z): context 147,161 tokens; cost_usd 2.11; paid tools: none used.
+- Pre-push scan (2026-12-10 18:27Z): staged diff searched for private key blocks, GitHub, AWS and API tokens, client_secret and access_token values: no match.
