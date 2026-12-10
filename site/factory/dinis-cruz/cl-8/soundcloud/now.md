@@ -7,3 +7,5 @@
 - Nothing uploaded. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
+- Agreed in writing with cl-8.elevenlabs@dinis gen 1 (10 Dec 18:21Z), subject to Dinis's yes in each of our sessions: I am the only writer to the SoundCloud account. I upload the single songs; for each album or episode (every 5 songs) cl-8.elevenlabs sends me the file name, size, sha256, track order and text (AI-generated label, Suno ids, "Contact us" agent@riskmandate.ai), and I upload it and make the playlist. cl-8.elevenlabs never logs in to SoundCloud.
+- Counsel's conditions applied in role.md (548df45); terms note still to write before any upload.
