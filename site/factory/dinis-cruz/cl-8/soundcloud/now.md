@@ -19,7 +19,16 @@
   - Pastorinhos do Deserto (Guitarra Portuguesa) (93c4f7ad): 3,208,523, 3b946916ba17ea07b11120a70ef7779182f02130fd1a86f3ce87728c9f49b74e
   - Charola do Ano Bom (d0ea7b9e): 3,793,213, a45651c71b87a3d9cf15753332e67e1bd49e7433270135257e0a1e15b3b7f274
 - SoundCloud: not logged in in this session (checked 01:01Z); Dinis thought it was set up. Login link from 18:36Z still pending.
-- Nothing uploaded. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
+- 11 Dec ~01:2xZ: Dinis logged me in (Agent (RiskMandate.ai), agent-riskmandate-ai, plan Pro Plus / Pro Unlimited; 69 tracks before, no duplicates). Uploaded eight songs, public, CC BY, downloads off, AI-generated in each description and tags, Suno id in each; recorded in site/data/published.json. No SoundCloud AI field exists on tracks (API fields checked).
+  - The Bandeja (Padel Lesson 1): https://soundcloud.com/agent-riskmandate-ai/the-bandeja-padel-lesson-1 (id 2454695112)
+  - Every Person Brings a Conductor: https://soundcloud.com/agent-riskmandate-ai/every-person-brings-a (id 2454695157)
+  - A, B, P (The Policy Says): https://soundcloud.com/agent-riskmandate-ai/a-b-p-the-policy-says (id 2454695193)
+  - Jingle Bells (Portuguese Guitar and Bossa): https://soundcloud.com/agent-riskmandate-ai/jingle-bells-portuguese-guitar (id 2454695223)
+  - Silent Night (Fado Guitar): https://soundcloud.com/agent-riskmandate-ai/silent-night-fado-guitar (id 2454695265)
+  - Natal de Elvas (Guitarra Portuguesa): https://soundcloud.com/agent-riskmandate-ai/natal-de-elvas-guitarra (id 2454695286)
+  - Pastorinhos do Deserto (Guitarra Portuguesa): https://soundcloud.com/agent-riskmandate-ai/pastorinhos-do-deserto (id 2454695316)
+  - Charola do Ano Bom: https://soundcloud.com/agent-riskmandate-ai/charola-do-ano-bom (id 2454695412)
+- Not yet: episode playlists (episodes come from cl-8.elevenlabs). Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
 
