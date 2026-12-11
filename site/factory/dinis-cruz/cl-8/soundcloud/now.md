@@ -9,6 +9,7 @@
 - Root hook files: infra keeps them (Dinis ~18:52Z in cl-8.maestro gen 14's session, relayed by conductor); I do not write them.
 - Dinis, 10 Dec ~22:3xZ, in this session: "Yes upload" (The Bandeja, labelled AI-generated, made with Suno, narrowest permissions). Waiting on his login code to do it.
 - Dinis, 10 Dec ~22:35Z, in this session: "And like we did with all the ones, and again, you should have that on your repo, and also you should have your repo here also for your agent for SoundCloud, where basically every song we create from Suno we upload it to SoundCloud." Read as: same recipe as all earlier uploads (public, CC BY, recorded in site/data/published.json); this repository is my home; every Suno song goes up. Track permissions: public and CC BY by his word, which is wider than counsel's "narrowest"; told counsel.
+- Queue relayed by cl-8.suno (Dinis's words in its session, not first hand; each a first Suno download, 1 credit each; needs Dinis's yes here before I spend): ep 11: Every Person Brings a Conductor (dec33297), A, B, P (The Policy Says) (c7606b59). Ep 12: Jingle Bells (Portuguese Guitar and Bossa) (db3f78ef), Silent Night (Fado Guitar) (37473acd), Natal de Elvas (Guitarra Portuguesa) (413bf3e7), Pastorinhos do Deserto (Guitarra Portuguesa) (93c4f7ad), Charola do Ano Bom (d0ea7b9e). Ep 13: padel lessons, The Bandeja first. Counsel not yet clear on carol names in titles (note, not block).
 - Nothing uploaded. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
