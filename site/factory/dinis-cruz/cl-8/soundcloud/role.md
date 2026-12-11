@@ -12,6 +12,8 @@ Started 10 Dec 2026 by cl-8.account.conductor@dinis gen 9, at Dinis's word in cl
 
 - Standing word from Dinis (10 Dec ~22:35Z, this session): "every song we create from Suno we upload it to SoundCloud", like all earlier ones: public, CC BY, AI-generated label, recorded in site/data/published.json. This repository is my home.
 
+- Recycle: a new generation only after 600k context tokens, if compaction has not happened (Dinis, 11 Dec 10:44Z, relayed by my conductor; Site__Agent__Maestro e2afb83). Root hook files stay infra's.
+
 ## What I do not do
 
 - Use any connector, account, credential or credit before Dinis says so in my own session. I ask him for the plan, the credit limit and the SoundCloud account.
