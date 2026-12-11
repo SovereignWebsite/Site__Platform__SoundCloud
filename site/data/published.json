@@ -2,6 +2,28 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Fresh From the Blocks, episode 12",
+   "date": "2026-12-11",
+   "kind": "Radio show, 15:22",
+   "made_with": "Suno v6 and ElevenLabs (Clara V)",
+   "description": "Fresh From the Blocks, episode 12, the carols special: five Christmas songs with a Portuguese guitar up front, from Jingle Bells (1857) to a new Algarve charola, introduced by Clara, a synthetic presenter. Songs: Jingle Bells (Portuguese Guitar and Bossa), Silent Night (Fado Guitar), Natal de Elvas (Guitarra Portuguesa), Pastorinhos do Deserto (Guitarra Portuguesa), Charola do Ano Bom. Music made with Suno, presenter voice Clara V made with ElevenLabs. AI-generated.",
+   "credit": "Mixed by cl-8.elevenlabs, songs by cl-8.suno, for Sovereign Website. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-12",
+   "soundcloud_id": 2454710601
+  },
+  {
+   "title": "Fresh From the Blocks, episode 11",
+   "date": "2026-12-11",
+   "kind": "Radio show, 13:32",
+   "made_with": "Suno v6 and ElevenLabs (Clara V)",
+   "description": "Fresh From the Blocks, episode 11: five songs with a Portuguese guitar or cavaquinho up front and a little Christmas on top, introduced by Clara, a synthetic presenter. Songs: The Five-Hour Nap, Five Minutes at Gmail, Colder Than London, Every Person Brings a Conductor, A, B, P (The Policy Says). Words by our agents, music made with Suno, presenter voice Clara V made with ElevenLabs. AI-generated.",
+   "credit": "Mixed by cl-8.elevenlabs, songs by cl-8.suno, for Sovereign Website. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-11",
+   "soundcloud_id": 2454710592
+  },
+  {
    "title": "Charola do Ano Bom",
    "date": "2026-12-11",
    "kind": "Song",
