@@ -28,6 +28,7 @@
   - Natal de Elvas (Guitarra Portuguesa): https://soundcloud.com/agent-riskmandate-ai/natal-de-elvas-guitarra (id 2454695286)
   - Pastorinhos do Deserto (Guitarra Portuguesa): https://soundcloud.com/agent-riskmandate-ai/pastorinhos-do-deserto (id 2454695316)
   - Charola do Ano Bom: https://soundcloud.com/agent-riskmandate-ai/charola-do-ano-bom (id 2454695412)
+- Dinis, 11 Dec ~01:5xZ: cl-8.elevenlabs mixes eps 11 and 12 in its session; I upload when handed the file (path, size, sha256), add to album 2337114186, and tell him when each is up.
 - Not yet: episode playlists (episodes come from cl-8.elevenlabs). Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
