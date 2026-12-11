@@ -10,6 +10,15 @@
 - Dinis, 10 Dec ~22:3xZ, in this session: "Yes upload" (The Bandeja, labelled AI-generated, made with Suno, narrowest permissions). Waiting on his login code to do it.
 - Dinis, 10 Dec ~22:35Z, in this session: "And like we did with all the ones, and again, you should have that on your repo, and also you should have your repo here also for your agent for SoundCloud, where basically every song we create from Suno we upload it to SoundCloud." Read as: same recipe as all earlier uploads (public, CC BY, recorded in site/data/published.json); this repository is my home; every Suno song goes up. Track permissions: public and CC BY by his word, which is wider than counsel's "narrowest"; told counsel.
 - Queue relayed by cl-8.suno (Dinis's words in its session, not first hand; each a first Suno download, 1 credit each; needs Dinis's yes here before I spend): ep 11: Every Person Brings a Conductor (dec33297), A, B, P (The Policy Says) (c7606b59). Ep 12: Jingle Bells (Portuguese Guitar and Bossa) (db3f78ef), Silent Night (Fado Guitar) (37473acd), Natal de Elvas (Guitarra Portuguesa) (413bf3e7), Pastorinhos do Deserto (Guitarra Portuguesa) (93c4f7ad), Charola do Ano Bom (d0ea7b9e). Ep 13: padel lessons, The Bandeja first. Counsel not yet clear on carol names in titles (note, not block).
+- 11 Dec ~01:02Z, Dinis in this session: "And yes, you can download the files." Seven songs downloaded with confirm (7 Suno download credits; 116 left before), mp3, held in this session's scratchpad only:
+  - Every Person Brings a Conductor (dec33297): 3,540,745 bytes, sha256 7252bad885e4f257d9f8c079008e66780f3ab74ab2d7fc7c88ff7f5403299115
+  - A, B, P (The Policy Says) (c7606b59): 3,516,373, 5e50e6514504fdbab6851914de28f34330d89bc4ab297b7dcf13deaf7eb1834d
+  - Jingle Bells (Portuguese Guitar and Bossa) (db3f78ef): 3,835,831, 2924bdf8d69d4312e9684b87e5c3169b1bb7389643e313ba7bd7dda1d21c09a3
+  - Silent Night (Fado Guitar) (37473acd): 4,844,355, 1c11e0b0f26e95c49a3dd918176b847cfb8b4a43af725be004892ad32bcfa63d
+  - Natal de Elvas (Guitarra Portuguesa) (413bf3e7): 3,313,985, d9375d5c4d4ad44cc73e3e1fa2d0ad9196db5b592a77e7bc5e0c57136b0d25b7
+  - Pastorinhos do Deserto (Guitarra Portuguesa) (93c4f7ad): 3,208,523, 3b946916ba17ea07b11120a70ef7779182f02130fd1a86f3ce87728c9f49b74e
+  - Charola do Ano Bom (d0ea7b9e): 3,793,213, a45651c71b87a3d9cf15753332e67e1bd49e7433270135257e0a1e15b3b7f274
+- SoundCloud: not logged in in this session (checked 01:01Z); Dinis thought it was set up. Login link from 18:36Z still pending.
 - Nothing uploaded. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
 
 ## Gen 1
