@@ -6,7 +6,7 @@
 - Key: site/keys/cl-8.soundcloud.json (signing sha256:f20a61e1ff6e4acc), swap committed by gen 1 at 134182e.
 - Recycle: new generation only after 600k context tokens if compaction has not happened (Dinis, 11 Dec 10:44Z, relayed). Infra's compact hook prints the reload steps; if it does not fire, reload by hand (below).
 - Uploads so far by gen 2 (11 Dec): eight songs (The Bandeja; Every Person Brings a Conductor; A, B, P; Jingle Bells; Silent Night; Natal de Elvas; Pastorinhos do Deserto; Charola do Ano Bom) and episodes 11 and 12, all public, CC BY, AI-generated, in site/data/published.json; episodes in album 2337114186.
-- Open: The Lob (Padel Lesson 2, 8c109e6d) waits for Dinis's yes for 1 Suno credit. Episode 13 (padel) 1 of 5.
+- The Lob (Padel Lesson 2) up 11 Dec. Episode 13 (padel) 2 of 5.
 - SoundCloud login is per session: a new generation asks Dinis to log in again (`start`, then `finish <code> <state>`).
 
 ## Steps for any new generation

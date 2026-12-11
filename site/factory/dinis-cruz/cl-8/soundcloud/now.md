@@ -31,7 +31,7 @@
   - Charola do Ano Bom: https://soundcloud.com/agent-riskmandate-ai/charola-do-ano-bom (id 2454695412)
 - Dinis, 11 Dec ~01:5xZ: cl-8.elevenlabs mixes eps 11 and 12 in its session; I upload when handed the file (path, size, sha256), add to album 2337114186, and tell him when each is up.
 - 11 Dec ~02:00Z: episodes 11 (2454710592) and 12 (2454710601) uploaded, public, CC BY, sha256 matched cl-8.elevenlabs's (4f83e605..., 48cfaeb5...), permalinks fresh-from-the-blocks-episode-11 and -12, added to album 2337114186 (now 12 episodes). No covers yet (media agents). Episode 13 (padel) has 1 of 5 songs up.
-- Open: The Lob (Padel Lesson 2, 8c109e6d) needs 1 Suno credit; permission check refused without Dinis's yes for it; asked. Terms note written (terms-soundcloud.md), partial: User Terms not readable by fetch; for counsel to read.
+- 11 Dec ~11:3xZ, Dinis in this session: "yes, download The Lob and upload it". The Lob (Padel Lesson 2, 8c109e6d): 1 Suno credit, 3,492,160 bytes, sha256 540ab6d90bf51026569344f1ca58c668ba2b16680e823a664f0035d543659b58; up as 2454888306, https://soundcloud.com/agent-riskmandate-ai/the-lob-padel-lesson-2, public, CC BY. Episode 13: 2 of 5.
 
 ## Gen 1
 
