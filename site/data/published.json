@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "The Agent Observatory",
+   "date": "2026-12-14",
+   "kind": "Song",
+   "made_with": "Suno",
+   "description": "Indie rock with synth stabs and a female vocal, a song for the Agent Observatory: one section per area, from Galaxy to Mission Control. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music and voice made with Suno. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/the-agent-observatory",
+   "soundcloud_id": 2456313873,
+   "suno_id": "b560f331-2568-44bc-8864-d7c987950746"
+  },
+  {
    "title": "The Lob (Padel Lesson 2)",
    "date": "2026-12-11",
    "kind": "Song",
