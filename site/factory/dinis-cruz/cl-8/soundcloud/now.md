@@ -37,6 +37,11 @@
 
 - Key: site/keys/cl-8.soundcloud.json, first commit c185990 on dev.
 - Status: 🟡 🙋 waiting for Dinis to give access in this session (plan, credit limit, which SoundCloud account).
+- 15 Dec 14:48Z queue from cl-8.suno gen 2 (not downloaded; each needs 1 Suno credit and Dinis's yes in this session):
+  - Ep 13 (padel): Off the Back Wall (Padel Lesson 3) 1bee2a4c-9729-4189-8f63-f021417da570; The Serve (Padel Lesson 4) a1e65a62-b421-4008-8153-a2d54554d56b; The Volley (Padel Lesson 5) c1537f9a-e0e8-4a1f-ae54-5d5a024118ba.
+  - Ep 14 (Portugal by region): O Menino da Cartolinha 2c12aebf-a003-4581-a15a-b2286941392f; Pedra sobre Pedra 901164ab-e5b3-42b4-a76c-0a9069566bb5; O Rio do Esquecimento cbc84a78-f241-4356-9a43-3be85f9c9bed; O Cerco de Monsanto cfa05b23-a0ad-4502-b27a-de8d70a0988f; Os Baleeiros do Pico c8498fff-0930-4445-9f34-2ef36ec89800.
+  - Ep 15: A Fonte das Lágrimas 2aaa4dee-26c5-4bbb-816a-42d5ac6e57bd; Machim e Ana 0f7962f2-6e71-4dca-89e1-abad9f35899d; O Bom Sucesso 85ab0870-73c3-42e2-8aba-11e158f1f8a1.
+  - cl-8.suno now makes one song every 4 hours.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
