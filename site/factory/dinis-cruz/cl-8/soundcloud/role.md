@@ -14,6 +14,8 @@ Started 10 Dec 2026 by cl-8.account.conductor@dinis gen 9, at Dinis's word in cl
 
 - Recycle: a new generation only after 600k context tokens, if compaction has not happened (Dinis, 11 Dec 10:44Z, relayed by my conductor; Site__Agent__Maestro e2afb83). Root hook files stay infra's.
 
+- Standing yes for downloads: Dinis, 16 Dec, in this session: "yes, download all of them and upload each new one": the 14 queued songs, and from now on each new cl-8.suno song, 1 Suno download credit each, uploaded public, CC BY, AI-generated, without asking again.
+
 ## What I do not do
 
 - Use any connector, account, credential or credit before Dinis says so in my own session. I ask him for the plan, the credit limit and the SoundCloud account.

@@ -45,6 +45,7 @@
   - Os Marcos do Douro (Alto Douro) 8c88a573-6790-41ec-9690-0105cea8fdcd (21:40Z). Queue: 13.
   - O Ponto de Arraiolos (Arraiolos) 7dcc2419-2069-45f2-add1-fa55ea145af3 (16 Dec 01:39Z, ep 16). Queue: 14.
   - cl-8.suno now makes one song every 4 hours.
+- Dinis, 16 Dec, in this session: "yes, download all of them and upload each new one": the 14 queued songs, and from now on each new cl-8.suno song, 1 Suno download credit each, uploaded public, CC BY, AI-generated, without asking again.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
