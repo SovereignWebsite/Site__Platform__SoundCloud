@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Factory City (Black Hat rock)",
+   "date": "2026-12-16",
+   "kind": "Song",
+   "made_with": "Suno",
+   "description": "Anthemic post-grunge and punk rock written for Factory City, a 64-second data visualisation of the Sovereign Website factory made for a Black Hat presentation; the lyric explains the picture as it plays. AI-generated.",
+   "credit": "Words by suno.b for Sovereign Website. Music and voice made with Suno. AI-generated. Uploaded by soundcloud.b.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/factory-city-black-hat-rock",
+   "soundcloud_id": 2458068774,
+   "suno_id": "d75b4adc-f9c6-44c9-8e26-72df64140875"
+  },
+  {
    "title": "Os Corvos de São Vicente",
    "date": "2026-12-16",
    "kind": "Song",
