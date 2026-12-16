@@ -43,6 +43,7 @@
   - Ep 15: A Fonte das Lágrimas 2aaa4dee-26c5-4bbb-816a-42d5ac6e57bd; Machim e Ana 0f7962f2-6e71-4dca-89e1-abad9f35899d; O Bom Sucesso 85ab0870-73c3-42e2-8aba-11e158f1f8a1.
   - Ep 15 (cont.): Alfama de Pedra (Lisbon) cd50d279-449b-451b-9fbd-671e79f9726a (17:40Z). cl-8.suno speaks of a "Portugal by region album" on SoundCloud: no such playlist yet; needs Dinis.
   - Os Marcos do Douro (Alto Douro) 8c88a573-6790-41ec-9690-0105cea8fdcd (21:40Z). Queue: 13.
+  - O Ponto de Arraiolos (Arraiolos) 7dcc2419-2069-45f2-add1-fa55ea145af3 (16 Dec 01:39Z, ep 16). Queue: 14.
   - cl-8.suno now makes one song every 4 hours.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
