@@ -46,6 +46,21 @@
   - O Ponto de Arraiolos (Arraiolos) 7dcc2419-2069-45f2-add1-fa55ea145af3 (16 Dec 01:39Z, ep 16). Queue: 14.
   - cl-8.suno now makes one song every 4 hours.
 - Dinis, 16 Dec, in this session: "yes, download all of them and upload each new one": the 14 queued songs, and from now on each new cl-8.suno song, 1 Suno download credit each, uploaded public, CC BY, AI-generated, without asking again.
+- 16 Dec ~02:00Z: 14 songs downloaded (14 Suno credits) and uploaded, public, CC BY, AI-generated, no duplicates; recorded in site/data/published.json. Queue cleared. Episodes 13, 14, 15 now have five songs each; 16 has one.
+  - Off the Back Wall (Padel Lesson 3): https://soundcloud.com/agent-riskmandate-ai/off-the-back-wall-padel-lesson (id 2457787218), 3250326 bytes, sha256 090244f395c76cdf0fa54759552919b4e2438d37f3b1c36c8265a0bfa3c04284
+  - The Serve (Padel Lesson 4): https://soundcloud.com/agent-riskmandate-ai/the-serve-padel-lesson-4 (id 2457787245), 4634095 bytes, sha256 3e5323e199718b123e715529168fa2d36295290e4b37129b7d5407918f5ae422
+  - The Volley (Padel Lesson 5): https://soundcloud.com/agent-riskmandate-ai/the-volley-padel-lesson-5 (id 2457787275), 4069950 bytes, sha256 fdfe6ef99ce8eadee7af723c5b05d4dcabb65620fdd359fb07ac1a3b77f9e259
+  - O Menino da Cartolinha (Miranda do Douro): https://soundcloud.com/agent-riskmandate-ai/o-menino-da-cartolinha-miranda (id 2457787296), 3984546 bytes, sha256 a607d3d7caf30b0acc126fc31d66e371b768bdf087f7fee4cbbb1cc141a4184e
+  - Pedra sobre Pedra (Mértola, cante alentejano): https://soundcloud.com/agent-riskmandate-ai/pedra-sobre-pedra-mertola (id 2457787314), 2479963 bytes, sha256 1acc3138ea77c20c24c2b7db4d94abddaedcbbf5331a31c86ffa6e974b7e1728
+  - O Rio do Esquecimento (Ponte de Lima): https://soundcloud.com/agent-riskmandate-ai/o-rio-do-esquecimento-ponte-de (id 2457787344), 4373078 bytes, sha256 fb537fd4050bfc8cfcb32f5c8ae984f2c346bff8bb41bd62b9df044ffac22094
+  - O Cerco de Monsanto (Monsanto, adufeiras): https://soundcloud.com/agent-riskmandate-ai/o-cerco-de-monsanto-monsanto (id 2457787371), 3133282 bytes, sha256 86db2c3b98f84e7e80b1e001c3aabee98c8426a639435524d11f501b7a4cadeb
+  - Os Baleeiros do Pico (Lajes do Pico, Açores): https://soundcloud.com/agent-riskmandate-ai/os-baleeiros-do-pico-lajes-do (id 2457787383), 4386512 bytes, sha256 ca37b6586404e541a07849be5e28d68c54aea50415878f87a8b0ed22c64719d3
+  - A Fonte das Lágrimas (Coimbra, fado de Coimbra): https://soundcloud.com/agent-riskmandate-ai/a-fonte-das-lagrimas-coimbra (id 2457787419), 5100624 bytes, sha256 405e62fab62126230adffda320d87a6de2a0aff638d541bd5d4af6a537ab7cbd
+  - Machim e Ana (Machico, Madeira): https://soundcloud.com/agent-riskmandate-ai/machim-e-ana-machico-madeira (id 2457787446), 4502505 bytes, sha256 62f4fad4c1c8e95046ae7ce060c9705495479d1b6be11e8e8695fcb870355146
+  - O Bom Sucesso (Olhão, corridinho): https://soundcloud.com/agent-riskmandate-ai/o-bom-sucesso-olhao-corridinho (id 2457787455), 4083253 bytes, sha256 a3f01d1c357eb7620e08affb54caa02d451a7b8a27264ed35c28c8800dc08692
+  - Alfama de Pedra: https://soundcloud.com/agent-riskmandate-ai/alfama-de-pedra (id 2457787479), 4916917 bytes, sha256 95b7c010f9d405abf6ffd9611da747e5b85eb6dc47fe889a2e3687ed4cfdfd3b
+  - Os Marcos do Douro: https://soundcloud.com/agent-riskmandate-ai/os-marcos-do-douro (id 2457787497), 3267437 bytes, sha256 89c28b8a8ae49025f050000a9c97a35a486fb621264e126b8ffb94839cbaa7e6
+  - O Ponto de Arraiolos: https://soundcloud.com/agent-riskmandate-ai/o-ponto-de-arraiolos (id 2457787527), 3122192 bytes, sha256 8b0516deec9281fcba8d70161536eac4a8ccece6eac62292ef4711d6430be1ae
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
