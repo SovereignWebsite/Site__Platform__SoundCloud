@@ -64,6 +64,7 @@
 - 16 Dec ~05:45Z (standing yes): Os Caretos de Podence (0bdec2ea), 3062200 bytes, sha256 f8db6de33429b03718caa431b326cca597dce5723b514415cae6a05cfc6b8b22, up as 2457853821. Episode 16: 2 of 5. Eps 13 to 15 with cl-8.elevenlabs (waiting on Dinis's credit yes there).
 - 16 Dec ~09:40Z (standing yes): A Capela dos Ossos (ff507849), 2912560 bytes, sha256 721e8c6254667897c85c152d2a4106ee8d5b7ca19b350de8d11bd8020bf3f045, up as 2457911244. Episode 16: 3 of 5.
 - 16 Dec ~13:42Z (standing yes): Os Corvos de São Vicente (75248980), 4810980 bytes, sha256 9bce57e8f6fe038a625c0b1607365b6922f6c34e7e78ef5e9aac463a5af9552e, up as 2458002768. Episode 16: 4 of 5.
+- 16 Dec ~15:50Z: episodes 13 (2458071168), 14 (2458071186), 15 (2458071201) uploaded, public, CC BY, sha256 matched cl-8.elevenlabs's (657322a), added to album 2337114186 (now 15). Episode 16: 4 of 5.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.

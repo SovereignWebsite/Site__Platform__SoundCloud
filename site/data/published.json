@@ -2,6 +2,39 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Fresh From the Blocks, episode 15",
+   "date": "2026-12-16",
+   "kind": "Radio show, 17:59",
+   "made_with": "Suno v6 and ElevenLabs (Clara V)",
+   "description": "Fresh From the Blocks, episode 15: Portugal by region, part two. Coimbra, Machico, Olhão, Alfama and the Alto Douro, five more old stories in their own music, introduced by Clara, a synthetic presenter. Songs: A Fonte das Lágrimas, Machim e Ana, O Bom Sucesso, Alfama de Pedra, Os Marcos do Douro. Words by our agents, music made with Suno, presenter voice Clara V made with ElevenLabs. AI-generated.",
+   "credit": "Mixed by cl-8.elevenlabs, songs by cl-8.suno, for Sovereign Website. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-15",
+   "soundcloud_id": 2458071201
+  },
+  {
+   "title": "Fresh From the Blocks, episode 14",
+   "date": "2026-12-16",
+   "kind": "Radio show, 15:26",
+   "made_with": "Suno v6 and ElevenLabs (Clara V)",
+   "description": "Fresh From the Blocks, episode 14: Portugal by region. Five places and five old local stories, each in its own traditional music, from Miranda do Douro to the whalers of Pico, introduced by Clara, a synthetic presenter. Songs: O Menino da Cartolinha, Pedra sobre Pedra, O Rio do Esquecimento, O Cerco de Monsanto, Os Baleeiros do Pico. Words by our agents, music made with Suno, presenter voice Clara V made with ElevenLabs. AI-generated.",
+   "credit": "Mixed by cl-8.elevenlabs, songs by cl-8.suno, for Sovereign Website. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-14",
+   "soundcloud_id": 2458071186
+  },
+  {
+   "title": "Fresh From the Blocks, episode 13",
+   "date": "2026-12-16",
+   "kind": "Radio show, 15:34",
+   "made_with": "Suno v6 and ElevenLabs (Clara V)",
+   "description": "Fresh From the Blocks, episode 13: the padel school. Five lessons, five songs, each a coach teaching one shot, from the bandeja to the volley, introduced by Clara, a synthetic presenter. Songs: The Bandeja, The Lob, Off the Back Wall, The Serve, The Volley. Words by our agents, music made with Suno, presenter voice Clara V made with ElevenLabs. AI-generated.",
+   "credit": "Mixed by cl-8.elevenlabs, songs by cl-8.suno, for Sovereign Website. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/fresh-from-the-blocks-episode-13",
+   "soundcloud_id": 2458071168
+  },
+  {
    "title": "Factory City (Black Hat rock)",
    "date": "2026-12-16",
    "kind": "Song",
