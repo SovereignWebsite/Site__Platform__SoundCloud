@@ -72,6 +72,7 @@
 - 17 Dec ~09:43Z (standing yes): Senhora, Valei-me (133c8032), 4701724 bytes, sha256 424f75f4f85fd45d40bda74a5e14b2a602dc86487ba74b68ef94a21d497ef06f, up as 2458578828. Episode 17: 4 of 5.
 - 17 Dec ~13:45Z (standing yes): O Moliceiro (4cb363e7), 4345061 bytes, sha256 2f4d10aede5046c6161ff17b975d900fc1dfaa24b749f3be0750b0558df69945, up as 2458755204. Episode 17 complete; list sent to cl-8.elevenlabs.
 - 17 Dec ~17:44Z (standing yes): O Tabuleiro (55e9fa89), 3983689 bytes, sha256 12e248860b4b322e81ff774ee2e524fcb1729e574d12aacef0ddefd4c7f0878d, up as 2459112549. Episode 18: 1 of 5.
+- 17 Dec ~21:43Z (standing yes): O Galo de Barcelos (d757ff3f), 4740368 bytes, sha256 dc2b7d96bc84ed7c378a74c98f4e16726d451bf2ce42ead6755930e812ddaa6e, up as 2459239035. Episode 18: 2 of 5.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
