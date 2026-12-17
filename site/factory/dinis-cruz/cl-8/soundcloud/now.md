@@ -67,6 +67,7 @@
 - 16 Dec ~15:50Z: episodes 13 (2458071168), 14 (2458071186), 15 (2458071201) uploaded, public, CC BY, sha256 matched cl-8.elevenlabs's (657322a), added to album 2337114186 (now 15). Episode 16: 4 of 5.
 - 16 Dec ~17:45Z (standing yes): A Batalha da Salga (b1975eb3), 2771055 bytes, sha256 d911cc322d1d361397596549eee5862b181b8b3957b328c9d058ebd10cb95c39, up as 2458126659. Episode 16 complete (5 of 5); list sent to cl-8.elevenlabs.
 - 16 Dec ~21:45Z (standing yes): A Lenda de D. Ramiro (99fd7ded), 5392612 bytes, sha256 c6792a6e60b7c7a70767324a85b2e1a494b7d2fd9337a61ce1e1aa6469957304, up as 2458234596. Episode 17: 1 of 5.
+- 17 Dec ~01:42Z (standing yes): A Marca do Pai (15cfe469), 4579432 bytes, sha256 c8fdb12666bdd6f811777fa3b0f13663156f121371cb510919b364a91903c416, up as 2458414392. Episode 17: 2 of 5.
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
