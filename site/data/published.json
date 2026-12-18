@@ -2,6 +2,18 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Vila das Rainhas",
+   "date": "2026-12-18",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal by region, song 23, from Óbidos: a woman's voice and a women's refrain over a guitar, about the walled town given to Portugal's queens as part of their dowry until 1834. For episode 18 of Fresh From the Blocks. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/vila-das-rainhas",
+   "soundcloud_id": 2459339766,
+   "suno_id": "15b6a22a-2137-4f95-8610-02865ad4d90f"
+  },
+  {
    "title": "O Galo de Barcelos",
    "date": "2026-12-17",
    "kind": "Song",
