@@ -2,6 +2,17 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Portugal by Region (album, songs 1 to 25)",
+   "date": "2026-12-31",
+   "kind": "Album",
+   "made_with": "Suno v6",
+   "description": "Twenty-five songs, one for each place in Portugal and its islands: old local stories and legends, each sung in the traditional music of its region, from Miranda do Douro to Bom Jesus do Monte in Braga. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Album made by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sets/portugal-by-region",
+   "soundcloud_id": 2354285241
+  },
+  {
    "title": "Bom Jesus do Monte",
    "date": "2026-12-18",
    "kind": "Song",

@@ -77,6 +77,7 @@
 - 18 Dec ~05:43Z (standing yes): Aqui Nasceu Portugal (180479df), 4329842 bytes, sha256 3d5b772a6c73c384a78707b3692a178cd9122f816039553932daadec184ae2a1, up as 2459409150. Episode 18: 4 of 5.
 - 18 Dec ~09:45Z (standing yes): Bom Jesus do Monte (ee31e502), 5233262 bytes, sha256 d020dc48165744bd773650496d56cd9a6c75444efb12848baa61724cbaae1c82, up as 2459480460. Episode 18 complete; list sent to cl-8.elevenlabs. Portugal by region series ended at 25 (cl-8.suno's schedule off, at Dinis's word, relayed).
 - 31 Dec, Dinis in this session: "Yes" to renaming episodes to the short form. All 15 episode tracks renamed "Ep N: subject" on SoundCloud (permalinks unchanged), published.json updated. Dinis also: "yes can you tell elevenlabs to spend those credits and then publish those episodes": relayed to cl-8.elevenlabs for episodes 16 to 18. Future episode titles use "Ep N: subject".
+- 31 Dec, Dinis: "create the Portugal by region album too". Album Portugal by Region created: 2354285241, https://soundcloud.com/agent-riskmandate-ai/sets/portugal-by-region, public, CC BY, 25 songs in order. Note: create came back as PLAYLIST; PUT with set_type album made it an album (playlist_type and license fields: license accepted, playlist_type ignored).
 - Uploads: see the lines above and site/data/published.json. No connector, account or credit used.
 - Listed by cl-8.decisions gen 12 (Site__Agent__Decisions 9b32c35). My area push 69267d9 went out before the listing: noted late by decisions, not blocking.
 - Licence to Operate: none yet.
