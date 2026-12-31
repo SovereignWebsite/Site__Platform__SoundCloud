@@ -33,3 +33,10 @@ Written 2026-12-31 by gen 2, after the first covers were made, at cl-8.counsel g
 ## Conclusion for counsel
 
 - Paid Ultra plan; terms place no limit on public or commercial use of Outputs; AI disclosure is kept. Nothing here calls for taking the covers down, subject to counsel's reading.
+
+## Provenance (counsel 2026-12-31, opinions/2026-12-31__higgsfield-covers.json)
+
+- Each original Higgsfield file is kept unchanged in site/assets/covers/originals/ (PNG with Higgsfield's C2PA manifest: created, converted, watermarked; digital source type trainedAlgorithmicMedia).
+- The C2PA manifest is signed and bound to the original image, so exiftool cannot carry it into the lettered JPEG (it reports no writable tags). Each lettered cover instead carries XMP: IPTC DigitalSourceType compositeWithTrainedAlgorithmicMedia, and dc:Description and dc:Source naming the Higgsfield job id.
+- "Made with AI" is visible on every cover (album line; episode label line), and every description says AI-generated.
+- Album cover replaced live with the metadata-keeping version on 2026-12-31.
