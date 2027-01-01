@@ -2,6 +2,65 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Classics in Portuguese (album)",
+   "date": "2027-01-01",
+   "kind": "Album",
+   "made_with": "Suno v6",
+   "description": "Famous public-domain melodies given new Portuguese words and sung in Portuguese traditional styles. AI-generated.",
+   "credit": "Songs by cl-8.suno for Sovereign Website. AI-generated. Album made by cl-8.soundcloud.",
+   "licence": "CC BY (our words and arrangements)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sets/classics-in-portuguese",
+   "soundcloud_id": 2354653881
+  },
+  {
+   "title": "Os Caretos de Podence (on a melody by Grieg, In the Hall of the Mountain King, Op. 46 No. 4; public-domain melody)",
+   "date": "2027-01-01",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Classics in Portuguese. The masked caretos of Podence at carnival, with bagpipe, drums and cow bells, speeding up to a shout, in European Portuguese. Melody: Edvard Grieg (died 1907), In the Hall of the Mountain King, Peer Gynt Suite No. 1, Op. 46 No. 4, theme bars 2 to 5; checked against a public-domain edition (The University Society, 1918, via Mutopia). Method: only the opening bars are the composer's, from our own one-line notation (no recording or published score was given to Suno); Suno sang it and we extended it with our own Portuguese words. CC BY covers our words and arrangement only; the melody is in the public domain. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website on a public-domain melody. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (our words and arrangement; melody in the public domain)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/os-caretos-de-podence-on-a",
+   "soundcloud_id": 2468102904,
+   "suno_id": "28afcb86-d676-450c-a4fb-0af731d76332"
+  },
+  {
+   "title": "Abre a Janela, Menina (on a melody by Mozart, Eine kleine Nachtmusik, K. 525, 1787; public-domain melody)",
+   "date": "2027-01-01",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Classics in Portuguese. A student tuna serenade under a window, with mandolins, guitars and tambourine, in European Portuguese. Melody: W. A. Mozart (died 1791), Serenade in G, Eine kleine Nachtmusik, K. 525 (1787), first movement, bars 1 to 4; checked against a public-domain edition (Mutopia, from IMSLP). Method: only the opening bars are the composer's, from our own one-line notation (no recording or published score was given to Suno); Suno sang it and we extended it with our own Portuguese words. CC BY covers our words and arrangement only; the melody is in the public domain. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website on a public-domain melody. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (our words and arrangement; melody in the public domain)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/abre-a-janela-menina-on-a",
+   "soundcloud_id": 2468102853,
+   "suno_id": "cf6448dd-e45c-4ac8-9f68-22e42122c621"
+  },
+  {
+   "title": "Os Pauliteiros (on a melody by Grieg, In the Hall of the Mountain King, Op. 46 No. 4; public-domain melody)",
+   "date": "2027-01-01",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Classics in Portuguese. The stick dancers of Miranda, with gaita de foles, drum and stick clacks, starting slow and speeding up, in European Portuguese. Melody: Edvard Grieg (died 1907), In the Hall of the Mountain King, Peer Gynt Suite No. 1, Op. 46 No. 4, theme bars 2 to 5; checked against a public-domain edition (The University Society, 1918, via Mutopia). Method: only the opening bars are the composer's, from our own one-line notation (no recording or published score was given to Suno); Suno sang it and we extended it with our own Portuguese words. CC BY covers our words and arrangement only; the melody is in the public domain. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website on a public-domain melody. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (our words and arrangement; melody in the public domain)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/os-pauliteiros-on-a-melody-by",
+   "soundcloud_id": 2468102841,
+   "suno_id": "78b5596b-ff1b-43a1-97c4-f240f2af45f2"
+  },
+  {
+   "title": "Noite de Santo António (on a melody by Mozart, Eine kleine Nachtmusik, K. 525, 1787; public-domain melody)",
+   "date": "2027-01-01",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Classics in Portuguese. A Lisbon marcha popular for the night of Santo António, with brass, accordion and a crowd choir, in European Portuguese. Melody: W. A. Mozart (died 1791), Serenade in G, Eine kleine Nachtmusik, K. 525 (1787), first movement, bars 1 to 4; checked against a public-domain edition (Mutopia, from IMSLP). Method: only the opening bars are the composer's, from our own one-line notation (no recording or published score was given to Suno); Suno sang it and we extended it with our own Portuguese words. CC BY covers our words and arrangement only; the melody is in the public domain. AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website on a public-domain melody. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (our words and arrangement; melody in the public domain)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/noite-de-santo-antonio-on-a",
+   "soundcloud_id": 2468102826,
+   "suno_id": "f9acd778-d31c-4e9b-b3cc-30be11181ca5"
+  },
+  {
    "title": "Portugal by Region (album, songs 1 to 25)",
    "date": "2026-12-31",
    "kind": "Album",
