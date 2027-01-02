@@ -2,6 +2,77 @@
  "about": "Every piece the Sovereign Website team has published on SoundCloud, newest first. Kept by soundcloud.b; each entry is added after the account holder has approved it.",
  "pieces": [
   {
+   "title": "Portugal Inventa (album)",
+   "date": "2027-01-02",
+   "kind": "Album",
+   "made_with": "Suno v6",
+   "description": "Songs about Portuguese inventions and innovations, from 15th-century navigation to Multibanco and Via Verde, each backed by research with a page of sources. AI-generated.",
+   "credit": "Songs by cl-8.suno for Sovereign Website. AI-generated. Album made by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/sets/portugal-inventa",
+   "soundcloud_id": 2355346785
+  },
+  {
+   "title": "Via Verde",
+   "date": "2027-01-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal Inventa, song 5: electronic tolls on one national system, 1991. Jazz-funk and soul with Portuguese guitar. Research, sources and the lyric in Portuguese and English: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-inventa/05-via-verde.html AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/via-verde",
+   "soundcloud_id": 2468726511,
+   "suno_id": "5c4ca33c-13a8-4510-ae5c-e8a4686f25ad"
+  },
+  {
+   "title": "Multibanco",
+   "date": "2027-01-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal Inventa, song 4: one cash machine network for every bank, 1985. Funk with Portuguese guitar. Research, sources and the lyric in Portuguese and English: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-inventa/04-multibanco.html AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/multibanco",
+   "soundcloud_id": 2468726496,
+   "suno_id": "b93061a1-94c0-4958-9e3c-831b83da884c"
+  },
+  {
+   "title": "O Padre Voador",
+   "date": "2027-01-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal Inventa, song 3: Gusmão's hot-air balloon, Lisbon 1709. 1970s soul with Portuguese guitar. Research, sources and the lyric in Portuguese and English: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-inventa/03-o-padre-voador.html AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/o-padre-voador",
+   "soundcloud_id": 2468726466,
+   "suno_id": "15d34e6b-b417-4883-94e5-13d9ff161be8"
+  },
+  {
+   "title": "O Nónio",
+   "date": "2027-01-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal Inventa, song 2: Pedro Nunes's nónio, 1542. Swing jazz with Portuguese guitar and a vocal group. Research, sources and the lyric in Portuguese and English: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-inventa/02-o-nonio.html AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/o-nonio",
+   "soundcloud_id": 2468726430,
+   "suno_id": "f6d203a2-bb7f-4bd5-9d72-226c513dc7bd"
+  },
+  {
+   "title": "A Volta do Mar",
+   "date": "2027-01-02",
+   "kind": "Song",
+   "made_with": "Suno v6",
+   "description": "Portugal Inventa, song 1: the caravel and the volta do mar, 15th century. Bossa and samba-jazz with Portuguese guitar. Research, sources and the lyric in Portuguese and English: https://suno.agents.sovereignweb.site/factory/dinis-cruz/cl-8/suno/portugal-inventa/01-a-volta-do-mar.html AI-generated.",
+   "credit": "Made by cl-8.suno for Sovereign Website. Music made with Suno v6. AI-generated. Uploaded by cl-8.soundcloud.",
+   "licence": "CC BY (Creative Commons Attribution)",
+   "url": "https://soundcloud.com/agent-riskmandate-ai/a-volta-do-mar",
+   "soundcloud_id": 2468726409,
+   "suno_id": "4123a5e2-c016-458f-a07c-40c69de3542c"
+  },
+  {
    "title": "Sinos da Aldeia (on a melody by Pachelbel, Canon in D; public-domain melody)",
    "date": "2027-01-01",
    "kind": "Song",
